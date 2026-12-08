@@ -1,0 +1,399 @@
+{
+  "roots": {
+    "C:\\mwtmp\\gh\\slim": {
+      "exists": true,
+      "read_content": true,
+      "lakefiles": [
+        "C:\\mwtmp\\gh\\slim\\archive\\sylva_complete\\lakefile.toml",
+        "C:\\mwtmp\\gh\\slim\\consumer\\lakefile.toml",
+        "C:\\mwtmp\\gh\\slim\\releases\\src\\lakefile.toml",
+        "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\lakefile.lean"
+      ],
+      "lakefile_count": 4,
+      "lean_toolchain_files": [
+        "C:\\mwtmp\\gh\\slim\\archive\\sylva_complete\\lean-toolchain",
+        "C:\\mwtmp\\gh\\slim\\consumer\\lean-toolchain",
+        "C:\\mwtmp\\gh\\slim\\releases\\src\\lean-toolchain",
+        "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\lean-toolchain"
+      ],
+      "lean_toolchain_count": 4,
+      "lean_files": 142316,
+      "files_with_declarations": 139106,
+      "imports_top": [
+        [
+          "SylvaFormalization",
+          237936
+        ],
+        [
+          "Mathlib",
+          139702
+        ],
+        [
+          "Basic",
+          41
+        ],
+        [
+          "TOESylva",
+          18
+        ],
+        [
+          "--",
+          18
+        ],
+        [
+          "StandardModel",
+          15
+        ],
+        [
+          "Cosmology",
+          13
+        ],
+        [
+          "CondensedMatter",
+          12
+        ],
+        [
+          "InformationGeometry",
+          12
+        ],
+        [
+          "Renormalization",
+          11
+        ],
+        [
+          "CookLevin",
+          10
+        ],
+        [
+          "StringTheory",
+          10
+        ],
+        [
+          "NPClass",
+          9
+        ],
+        [
+          "定理:",
+          9
+        ],
+        [
+          "命题:",
+          9
+        ]
+      ],
+      "markers": {
+        "decls": 26892120,
+        "sorry": 41947,
+        "admit": 223,
+        "axiom_or_opaque": 263,
+        "native_decide": 43,
+        "selflabel_flag": 91
+      },
+      "sample_files": [
+        {
+          "path": "academic\\desktop_zip_extracted\\04_NavierStokes_Formalization_Fixed.lean",
+          "decls": 21,
+          "sorry": 1,
+          "bytes": 25474
+        },
+        {
+          "path": "academic\\desktop_zip_extracted\\05_FourForcesUnification_Formalization_Fixed.lean",
+          "decls": 33,
+          "sorry": 0,
+          "bytes": 32847
+        },
+        {
+          "path": "academic\\desktop_zip_extracted\\Basic.lean",
+          "decls": 5,
+          "sorry": 0,
+          "bytes": 1800
+        },
+        {
+          "path": "archive\\sylva_complete\\BandTheory.lean",
+          "decls": 27,
+          "sorry": 1,
+          "bytes": 9896
+        },
+        {
+          "path": "archive\\sylva_complete\\BasicTutorial.lean",
+          "decls": 21,
+          "sorry": 0,
+          "bytes": 12850
+        },
+        {
+          "path": "archive\\sylva_complete\\BSD.lean",
+          "decls": 15,
+          "sorry": 0,
+          "bytes": 18106
+        },
+        {
+          "path": "archive\\sylva_complete\\CookLevin.lean",
+          "decls": 10,
+          "sorry": 1,
+          "bytes": 20609
+        },
+        {
+          "path": "archive\\sylva_complete\\CookLevin_theorem.lean",
+          "decls": 12,
+          "sorry": 11,
+          "bytes": 36967
+        },
+        {
+          "path": "archive\\sylva_complete\\CP004.lean",
+          "decls": 10,
+          "sorry": 2,
+          "bytes": 14129
+        },
+        {
+          "path": "archive\\sylva_complete\\CP004_B2.lean",
+          "decls": 11,
+          "sorry": 0,
+          "bytes": 5552
+        },
+        {
+          "path": "archive\\sylva_complete\\EntropyGapSpectral.lean",
+          "decls": 6,
+          "sorry": 13,
+          "bytes": 29746
+        },
+        {
+          "path": "archive\\sylva_complete\\GF3Advanced.lean",
+          "decls": 22,
+          "sorry": 0,
+          "bytes": 9025
+        },
+        {
+          "path": "archive\\sylva_complete\\GravitationalField.lean",
+          "decls": 9,
+          "sorry": 0,
+          "bytes": 24626
+        },
+        {
+          "path": "archive\\sylva_complete\\LocalGlobalTemplate.lean",
+          "decls": 7,
+          "sorry": 0,
+          "bytes": 11997
+        },
+        {
+          "path": "archive\\sylva_complete\\NavierStokes.lean",
+          "decls": 19,
+          "sorry": 0,
+          "bytes": 22187
+        }
+      ]
+    },
+    "D:\\TOE-SYLVA-pull": {
+      "exists": true,
+      "read_content": false,
+      "lakefiles": [
+        "D:\\TOE-SYLVA-pull\\archive\\sylva_complete\\lakefile.toml",
+        "D:\\TOE-SYLVA-pull\\consumer\\lakefile.toml",
+        "D:\\TOE-SYLVA-pull\\releases\\src\\lakefile.toml",
+        "D:\\TOE-SYLVA-pull\\sylva_formalization\\SylvaFormalization\\lakefile.lean",
+        "D:\\TOE-SYLVA-pull\\sylva_formalization\\SylvaFormalization\\lakefile.lean.bak_monolithic",
+        "D:\\TOE-SYLVA-pull\\sylva_formalization\\SylvaFormalization\\mathlib4_extracted\\mathlib4-master\\DownstreamTest\\lakefile.toml"
+      ],
+      "lakefile_count": 6,
+      "lean_toolchain_files": [
+        "D:\\TOE-SYLVA-pull\\archive\\sylva_complete\\lean-toolchain",
+        "D:\\TOE-SYLVA-pull\\consumer\\lean-toolchain",
+        "D:\\TOE-SYLVA-pull\\releases\\src\\lean-toolchain",
+        "D:\\TOE-SYLVA-pull\\sylva_formalization\\SylvaFormalization\\lean-toolchain"
+      ],
+      "lean_toolchain_count": 4,
+      "lean_files": 150004,
+      "files_with_declarations": null,
+      "imports_top": null,
+      "markers": null,
+      "sample_files": []
+    },
+    "D:\\toe-sylva-final": {
+      "exists": true,
+      "read_content": true,
+      "lakefiles": [
+        "D:\\toe-sylva-final\\sylva_formalization\\SylvaFormalization\\lakefile.lean",
+        "D:\\toe-sylva-final\\sylva_formalization\\SylvaFormalization\\lakefile.lean.bak_before_remove_All"
+      ],
+      "lakefile_count": 2,
+      "lean_toolchain_files": [
+        "D:\\toe-sylva-final\\sylva_formalization\\SylvaFormalization\\lean-toolchain"
+      ],
+      "lean_toolchain_count": 1,
+      "lean_files": 142203,
+      "files_with_declarations": 139009,
+      "imports_top": [
+        [
+          "SylvaFormalization",
+          235254
+        ],
+        [
+          "Mathlib",
+          139445
+        ],
+        [
+          "SYLVA_Hierarchy",
+          913
+        ],
+        [
+          "Cosmology",
+          37
+        ],
+        [
+          "NPClass",
+          33
+        ],
+        [
+          "CondensedMatter",
+          32
+        ],
+        [
+          "QuantumChemistry",
+          30
+        ],
+        [
+          "Basic",
+          27
+        ],
+        [
+          "FifteenConstants",
+          25
+        ],
+        [
+          "SAT",
+          25
+        ],
+        [
+          "GaugeTheory",
+          22
+        ],
+        [
+          "InformationGeometry",
+          22
+        ],
+        [
+          "TopologicalInsulator",
+          21
+        ],
+        [
+          "StandardModel",
+          20
+        ],
+        [
+          "--",
+          20
+        ]
+      ],
+      "markers": {
+        "decls": 26886721,
+        "sorry": 41482,
+        "admit": 203,
+        "axiom_or_opaque": 539,
+        "native_decide": 12,
+        "selflabel_flag": 74
+      },
+      "sample_files": [
+        {
+          "path": "_streamA_probe.lean",
+          "decls": 5,
+          "sorry": 0,
+          "bytes": 438
+        },
+        {
+          "path": "framework\\66_beyond_standard_model.lean",
+          "decls": 58,
+          "sorry": 0,
+          "bytes": 27712
+        },
+        {
+          "path": "papers\\qec_ftqc\\QEC_FTQC_Formalization.lean",
+          "decls": 29,
+          "sorry": 7,
+          "bytes": 20766
+        },
+        {
+          "path": "papers\\数学基础强化_系列\\_panel_records\\ig_probe_20260812.lean",
+          "decls": 7,
+          "sorry": 0,
+          "bytes": 3294
+        },
+        {
+          "path": "sylva_formalization\\SylvaTestSuite.lean",
+          "decls": 21,
+          "sorry": 0,
+          "bytes": 6141
+        },
+        {
+          "path": "sylva_formalization\\SylvaTestSuiteComplete.lean",
+          "decls": 137,
+          "sorry": 0,
+          "bytes": 19978
+        },
+        {
+          "path": "sylva_formalization\\SylvaTestSuiteComplete_filled.lean",
+          "decls": 137,
+          "sorry": 0,
+          "bytes": 19978
+        },
+        {
+          "path": "sylva_formalization\\Test.lean",
+          "decls": 35,
+          "sorry": 0,
+          "bytes": 5769
+        },
+        {
+          "path": "sylva_formalization\\Test_amputated.lean",
+          "decls": 35,
+          "sorry": 2,
+          "bytes": 5740
+        },
+        {
+          "path": "sylva_formalization\\VerificationTests.lean",
+          "decls": 11,
+          "sorry": 0,
+          "bytes": 6017
+        },
+        {
+          "path": "sylva_formalization\\SylvaFormalization\\BCSTherory.lean",
+          "decls": 18,
+          "sorry": 0,
+          "bytes": 27406
+        },
+        {
+          "path": "sylva_formalization\\SylvaFormalization\\BerryConnection.lean",
+          "decls": 13,
+          "sorry": 0,
+          "bytes": 22288
+        },
+        {
+          "path": "sylva_formalization\\SylvaFormalization\\BerryCurvature.lean",
+          "decls": 13,
+          "sorry": 0,
+          "bytes": 23425
+        },
+        {
+          "path": "sylva_formalization\\SylvaFormalization\\BlochTheorem.lean",
+          "decls": 20,
+          "sorry": 0,
+          "bytes": 11762
+        },
+        {
+          "path": "sylva_formalization\\SylvaFormalization\\ChernNumber.lean",
+          "decls": 35,
+          "sorry": 0,
+          "bytes": 14714
+        }
+      ]
+    }
+  },
+  "mathlib": {
+    "name_hits": [],
+    "installed_toolchains": [
+      {
+        "toolchain": "leanprover--lean4---v4.29.0",
+        "has_Mathlib_lib": false
+      }
+    ],
+    "prebuilt_mathlib_oleans": []
+  },
+  "summary": {}
+}
