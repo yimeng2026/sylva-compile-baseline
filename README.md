@@ -97,3 +97,16 @@ python syntax_sample.py     # Mathlib 依赖文件的分层抽样判定
 我最初把 `lean-compile-check.yml` 放进了本仓的 `.github/workflows/`。但本仓**没有 Lean 源文件**，而该 workflow 假定的工作目录是 `sylva_formalization/SylvaFormalization`，于是它会**恒定变红**——一个必然失败且不含信息的 CI 信号，正是这个项目要消除的东西。已移到 `templates/lean-compile-check.yml` 并加范围说明；真正生效的副本只存在于 TOE-SYLVA 的 PR #20。
 
 另外本仓建仓时的 13 次逐文件推送触发了 11 次 Actions 运行（多次被并发取消），这也顺带证明 YAML 在 GitHub 侧可被正常解析。
+
+## 9. 机器检验的最终裁决（CI，mathlib 可用）
+
+本仓 README §2/§6 的推测已在 TOE-SYLVA 的 CI 上变成事实（run `48036989918`）：
+
+* `lake update` 与 `lake exe cache get` **均成功** -> 该 pin 版本的 mathlib 缓存可获得，依赖墙能翻；
+* 在此前提下逐个 `lake env lean` 编译含定理文件：**`RESULT pass=0 fail=7`**；
+* 失败原因已从解析错误（第 8/37 行）推进为**证明错误**（`Tactic 'rfl' failed`、`unsolved goals`、`unknown tactic`，第 100-285 行）；
+* 全量 `lake build` -> `build failed`。
+
+同一次运行上，既有 `Core Sorry Audit` 与 `Lean Core Build (four audited targets)` 仍为 success - 这精确说明了旧绿灯为什么不能当作"已被 Lean 接受"。
+
+详见 `results/ci_compile_evidence.md` 与 `results/repair_verification.json`（28/30 文件经修复后达到"可解析、仅缺依赖"状态；2 个仍有其它语法缺陷，未纳入）。
