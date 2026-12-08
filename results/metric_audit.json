@@ -1,0 +1,408 @@
+{
+  "flagged_union": 50,
+  "parse_blocking": 2,
+  "parsing_fine": 48,
+  "conclusion": "the pattern census counts occurrences, not defects that block compilation; after round 1 almost all remaining hits are cosmetic (literal backslash-n living inside a comment, or the word 'import' inside a comment line), so the metric over-reports",
+  "rows": [
+    {
+      "file": "Complexity/CookLevin_theorem.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "CondensedMatter.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "CondensedMatter/CrystalStructure.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "CondensedMatter/Hubbard.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "CondensedMatter/Superconductivity_Meta_Theorem.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "CondensedMatter/Superconductivity_Symmetry_Classification.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "Cosmology.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "EllipticCurveReduction.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "InformationGeometry.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "InformationGeometry/FisherMetric.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "Main_legacy.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "MathematicalTools/CP004.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "MathematicalTools/CP004_B2.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "MathematicalTools/DynamicalSystem.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "MathematicalTools/EmergentMath.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "MathematicalTools/GF3Advanced.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "MathematicalTools/LocalGlobalTemplate.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "MathematicalTools/ProvingTechniques.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "MathematicalTools/Renormalization_Group_Formalization.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "Meta/GravitationalField.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "Meta/MathAgent.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "MillenniumProblems/BSD.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "NumberTheory/EntropyGapSpectral.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "NumberTheory/NumericalZeros.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "NumberTheory/ZetaVerifier.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "Renormalization.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "Renormalization/Basic.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "SYLVA_BuildVerification.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "SYLVA_CrossModuleTheorems.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "SYLVA_DeepMath1518.lean",
+      "on_main": true,
+      "classify": "CLEAN",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "SYLVA_Emergence.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "SYLVA_Hierarchy.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "SYLVA_Information.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "SYLVA_Meta.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "StringTheory.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "Superconductivity.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "Superconductivity/RadiationTracker.lean",
+      "on_main": true,
+      "classify": "PARSE_ERROR",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": true
+    },
+    {
+      "file": "Superconductivity/Superconductivity_Material_Derivation.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "Superconductivity/Superconductivity_Pairing_Framework.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "SylvaInfrastructure/Constants.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "SylvaInfrastructure/SylvaTestSuiteComplete.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "TOE_SYLVA_Solutions/SylvaInfrastructure_Constants_Theorems.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "Tests/SylvaTestSuite.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "Tests/TestSuite.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "Tests/VerificationTests.lean",
+      "on_main": true,
+      "classify": "PARSE_ERROR",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": true
+    },
+    {
+      "file": "Tests/sylva_auto_proofs.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "Tests/sylva_test_suite.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "TopologicalInsulator/Basic.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": true,
+      "blocking": false
+    },
+    {
+      "file": "Tutorial/BasicTutorial.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": true,
+      "pattern_glued_now": false,
+      "blocking": false
+    },
+    {
+      "file": "Tutorial/SylvaExamples.lean",
+      "on_main": true,
+      "classify": "DEPS_ONLY",
+      "pattern_escaped_now": false,
+      "pattern_glued_now": false,
+      "blocking": false
+    }
+  ]
+}
