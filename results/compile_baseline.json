@@ -1,0 +1,111 @@
+{
+  "scope_root": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization",
+  "toolchain": "leanprover/lean4:v4.29.0",
+  "excluded_dirs": [
+    ".lake",
+    "__pycache__",
+    "_lake",
+    "archive",
+    "mathlib4_extracted"
+  ],
+  "population": {
+    "total_lean": 142037,
+    "needs_mathlib": 138843,
+    "needs_other_external": 22,
+    "standalone": 3172,
+    "standalone_empty": 3158,
+    "standalone_placeholder": 2,
+    "standalone_defs_only": 4,
+    "standalone_with_theorems": 8,
+    "sorry_tokens_all_standalone": 5,
+    "decls_all_standalone": 54
+  },
+  "candidates_with_theorems": 8,
+  "ran": 8,
+  "verdict_tally": {
+    "COMPILE_ERROR": 8
+  },
+  "decls_by_verdict": {
+    "COMPILE_ERROR": 53
+  },
+  "results": [
+    {
+      "file": "Tutorial\\BasicTutorial.lean",
+      "decls": 13,
+      "defs": 8,
+      "sorry": 0,
+      "verdict": "COMPILE_ERROR",
+      "exit": 1,
+      "first_diag": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Tutorial\\BasicTutorial.lean:37:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "MathematicalTools\\ProvingTechniques.lean",
+      "decls": 11,
+      "defs": 0,
+      "sorry": 0,
+      "verdict": "COMPILE_ERROR",
+      "exit": 1,
+      "first_diag": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\MathematicalTools\\ProvingTechniques.lean:56:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "Tests\\VerificationTests.lean",
+      "decls": 9,
+      "defs": 9,
+      "sorry": 0,
+      "verdict": "COMPILE_ERROR",
+      "exit": 1,
+      "first_diag": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Tests\\VerificationTests.lean:10:2: error: unexpected identifier; expected command"
+    },
+    {
+      "file": "Superconductivity\\Superconductivity_Pairing_Framework.lean",
+      "decls": 8,
+      "defs": 5,
+      "sorry": 0,
+      "verdict": "COMPILE_ERROR",
+      "exit": 1,
+      "first_diag": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Superconductivity\\Superconductivity_Pairing_Framework.lean:23:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "Main_legacy.lean",
+      "decls": 4,
+      "defs": 1,
+      "sorry": 0,
+      "verdict": "COMPILE_ERROR",
+      "exit": 1,
+      "first_diag": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Main_legacy.lean:4:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "MathematicalTools\\DynamicalSystem.lean",
+      "decls": 3,
+      "defs": 0,
+      "sorry": 0,
+      "verdict": "COMPILE_ERROR",
+      "exit": 1,
+      "first_diag": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\MathematicalTools\\DynamicalSystem.lean:8:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "MathematicalTools\\Renormalization_Group_Formalization.lean",
+      "decls": 3,
+      "defs": 0,
+      "sorry": 0,
+      "verdict": "COMPILE_ERROR",
+      "exit": 1,
+      "first_diag": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\MathematicalTools\\Renormalization_Group_Formalization.lean:22:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "MathematicalTools\\LocalGlobalTemplate.lean",
+      "decls": 2,
+      "defs": 5,
+      "sorry": 0,
+      "verdict": "COMPILE_ERROR",
+      "exit": 1,
+      "first_diag": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\MathematicalTools\\LocalGlobalTemplate.lean:27:2: error: unexpected token '\\'; expected command"
+    }
+  ],
+  "caveats": [
+    "Files importing Mathlib are counted but NOT compiled: mathlib is not installed and no .olean build artefacts exist on this machine.",
+    "EMPTY_FILE / PLACEHOLDER are reported separately and are NOT credited as verified content.",
+    "COMPILES_WITH_SORRY = elaborates as a stub; it is not a proof.",
+    "The worktree scanned is the pre-split state; the bulk SYLVA_Proven* corpus was later externalised to sylva-proven-corpus."
+  ]
+}
