@@ -91,3 +91,9 @@ python syntax_sample.py     # Mathlib 依赖文件的分层抽样判定
 
 **License**：Apache-2.0（与被审计仓库 TOE-SYLVA 的 `Synthesis`/`evidence-schema` 治理件一致）
 **状态**：Under Suspicion —— 本文所有数字都由脚本产出、可被重跑推翻；若你的环境有 mathlib 并能 `lake build` 通过，请把结果提上来，我据此把档位改判为 `machine_checked` 并保留本次记录。
+
+## 8. 本次交付自身的一个疏漏（已修正）
+
+我最初把 `lean-compile-check.yml` 放进了本仓的 `.github/workflows/`。但本仓**没有 Lean 源文件**，而该 workflow 假定的工作目录是 `sylva_formalization/SylvaFormalization`，于是它会**恒定变红**——一个必然失败且不含信息的 CI 信号，正是这个项目要消除的东西。已移到 `templates/lean-compile-check.yml` 并加范围说明；真正生效的副本只存在于 TOE-SYLVA 的 PR #20。
+
+另外本仓建仓时的 13 次逐文件推送触发了 11 次 Actions 运行（多次被并发取消），这也顺带证明 YAML 在 GitHub 侧可被正常解析。
