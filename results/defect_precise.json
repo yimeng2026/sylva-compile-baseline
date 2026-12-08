@@ -1,0 +1,78 @@
+{
+  "glued_import_files": 21,
+  "esc_corruption_files": 30,
+  "md_lines_inside_block_comment": 198402,
+  "md_files_all_inside_comment": 66166,
+  "md_files_with_bare_md": 6,
+  "glued_examples": [
+    {
+      "file": "CondensedMatter.lean",
+      "line": "New code should import specific submodules directly."
+    },
+    {
+      "file": "Cosmology.lean",
+      "line": "New code should import specific submodules directly."
+    },
+    {
+      "file": "InformationGeometry.lean",
+      "line": "New code should import specific submodules directly."
+    },
+    {
+      "file": "Renormalization.lean",
+      "line": "New code should import specific submodules directly."
+    },
+    {
+      "file": "StringTheory.lean",
+      "line": "New code should import specific submodules directly."
+    }
+  ],
+  "esc_examples": [
+    "EllipticCurveReduction.lean",
+    "Main_legacy.lean",
+    "Complexity\\CookLevin_theorem.lean",
+    "CondensedMatter\\CrystalStructure.lean",
+    "CondensedMatter\\Superconductivity_Meta_Theorem.lean",
+    "CondensedMatter\\Superconductivity_Symmetry_Classification.lean",
+    "MathematicalTools\\CP004.lean",
+    "MathematicalTools\\CP004_B2.lean",
+    "MathematicalTools\\DynamicalSystem.lean",
+    "MathematicalTools\\EmergentMath.lean",
+    "MathematicalTools\\GF3Advanced.lean",
+    "MathematicalTools\\LocalGlobalTemplate.lean"
+  ],
+  "bare_md_examples": [
+    "SYLVA_Evolution.lean",
+    "SYLVA_InstanceLibrary.lean",
+    "SYLVA_MetaProgramming.lean",
+    "SYLVA_NotationLibrary.lean",
+    "SYLVA_TacticLibrary2.lean"
+  ],
+  "dependency_wall_evidence": [
+    {
+      "file": "CondensedMatter/CrystalStructure.lean",
+      "exit": 1,
+      "diagnostics_head": [
+        "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\CondensedMatter/CrystalStructure.lean:8:2: error: unexpected token '\\'; expected command",
+        "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\CondensedMatter/CrystalStructure.lean:16:21: error: unexpected token '\\'; expected '#guard_msgs', 'abbrev', 'add_decl_doc', 'axiom', 'binder_predicate', 'builtin_dsimproc', 'builtin_dsimproc_decl', 'builtin_grind_propagator', 'builtin_initialize', 'builtin_simproc', 'builtin_simproc_decl', 'class', 'coinductive', 'declare_simp_like_tactic', 'declare_syntax_cat', 'def', 'dsimproc', 'dsimproc_decl', 'elab', 'elab_rules', 'example', 'grind_propagator', 'inductive', 'infix', 'infixl', 'infixr', 'initialize', 'instance', 'macro', 'macro_rules', 'notation', 'opaque', 'postfix', 'prefix', 'recommended_spelling', 'register_error_explanation', 'register_tactic_tag', 'register_try?_tactic', 'simproc', 'simproc_decl', 'structure', 'syntax', 'tactic_extension', 'theorem' or 'unif_hint'",
+        "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\CondensedMatter/CrystalStructure.lean:18:13: error: unexpected token '\\'; expected '#guard_msgs', 'abbrev', 'add_decl_doc', 'axiom', 'binder_predicate', 'builtin_dsimproc', 'builtin_dsimproc_decl', 'builtin_grind_propagator', 'builtin_initialize', 'builtin_simproc', 'builtin_simproc_decl', 'class', 'coinductive', 'declare_simp_like_tactic', 'declare_syntax_cat', 'def', 'dsimproc', 'dsimproc_decl', 'elab', 'elab_rules', 'example', 'grind_propagator', 'inductive', 'infix', 'infixl', 'infixr', 'initialize', 'instance', 'macro', 'macro_rules', 'notation', 'opaque', 'postfix', 'prefix', 'recommended_spelling', 'register_error_explanation', 'register_tactic_tag', 'register_try?_tactic', 'simproc', 'simproc_decl', 'structure', 'syntax', 'tactic_extension', 'theorem' or 'unif_hint'",
+        "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\CondensedMatter/CrystalStructure.lean:20:11: error: Function expected at",
+        "AddCommGroup",
+        "but this term has type"
+      ]
+    },
+    {
+      "file": "Complexity/CookLevin_theorem.lean",
+      "exit": 1,
+      "diagnostics_head": [
+        "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Complexity/CookLevin_theorem.lean:18:2: error: unexpected token '\\'; expected command",
+        "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Complexity/CookLevin_theorem.lean:19:0: error: invalid 'import' command, it must be used in the beginning of the file"
+      ]
+    }
+  ],
+  "interpretation": {
+    "glued_import_files": "files where `import` is stuck behind other text (real parse defect)",
+    "esc_corruption_files": "files containing the literal sequence '-/\\n' (escaped-newline corruption)",
+    "md_files_all_inside_comment": "'=====' only inside /- -/ block comments -> LEGAL Lean, not a defect",
+    "md_files_with_bare_md": "'=====' appearing outside any block comment -> would be a real parse error"
+  }
+}
