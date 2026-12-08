@@ -1,0 +1,93 @@
+# sylva-compile-baseline
+
+**目的**：给 TOE-SYLVA 的 Lean 语料建一份**可复算的编译基线**，回答一个此前从未被诚实回答过的问题——
+
+> 这些 `.lean` 文件，到底有多少**真的被 Lean 接受过**？
+
+答案不是"零 sorry 所以全通过"。现有 CI 的 `sorry-audit` 只做
+`grep -rn '^\s*sorry\b'`，**从不编译**；所以"零 sorry"只证明"文件里没出现 `sorry` 这两个词"。
+
+---
+
+## 1. 实测结论（2026-12-08，本机 CPU，Lean `v4.29.0`＝仓库 pin 的 toolchain）
+
+扫描范围：`sylva_formalization/SylvaFormalization`（排除 `mathlib4_extracted/`、`archive/`、构建目录）。
+
+| 指标 | 数值 | 含义 |
+|---|---:|---|
+| `.lean` 文件总数 | **142,037** | 语料规模 |
+| `import Mathlib` | **138,843（97.75%）** | 本机无 mathlib ⇒ **无法验证**（非"失败"） |
+| 需要其它外部依赖 | 22 | 同上 |
+| **不依赖 mathlib 的文件** | **3,172（2.23%）** | 本机唯一可判定的子集 |
+| ├─ **空文件（0 字节/纯空白）** | **3,158** | 无内容，不得记为成果 |
+| ├─ 自述占位文件（"占位…原文件为空"） | 2 | 同上 |
+| ├─ 只有 `def`，无定理 | 4 | 同上 |
+| └─ **含 `theorem/lemma/example`** | **8** | 见下 |
+| 这 8 个的编译结果 | **8 个全部 COMPILE_ERROR** | **0 个通过** |
+| 全语料 `sorry` 出现次数 | **41,947** | 而 CI 报 0（口径不同） |
+| 全语料 `admit` | 223 | 同上 |
+| 全语料 `axiom`/`opaque` | 263 | 未给证明的公理 |
+| 全语料 `native_decide` | 43 | 信任 kernel 的判定 |
+
+**全语料声明密度**：行首 `theorem|lemma|example|def|…` 命中 **26,892,120** 次（下界，宽松式含 `protected` 会更高）。文件数与声明数都不能当作"已验证"的证据。
+
+## 2. 抽样：装好 mathlib 就能编吗？
+
+对 Mathlib 依赖型文件做分层抽样（25 个目录、每目录随机、seed=20261208、N=100；每目录枚举上限 400，见 §4 局限）：
+
+| 分类 | n | 比例 |
+|---|---:|---:|
+| `NEEDS_MATHLIB`（**能解析**，只是缺依赖） | 91 | 91% |
+| `SYNTAX_ERROR`（**解析就失败**，mathlib 救不了） | **9** | **9%** |
+
+⇒ 至少 9% 的 Mathlib 依赖文件**在任何环境下都不可能曾被机器检验**。
+
+## 3. 已定位的具体缺陷（可修）
+
+| 缺陷 | 文件数 | 证据 |
+|---|---:|---|
+| 字面 `-\n`（转义未解释：`-/` 后跟反斜杠 n，导致 `import` 掉进注释、后续全部错位） | **30** | `Main_legacy.lean`、`Complexity/CookLevin_theorem.lean`、`CondensedMatter/CrystalStructure.lean` … |
+| `import` 被粘在同行其它文本之后 | **21** | `defect_precise.json` |
+| `=====` 出现在**块注释之外**（真会报错） | **6** | `SYLVA_Evolution.lean` 等 |
+| `=====` 出现在块注释**之内**（合法 Lean，**不是缺陷**） | 66,166 | 见 §4 |
+
+第 3 类是我自己第一版扫出来的假阳性——`markdown_separators=66,172` 看起来吓人，但精确定位后发现 66,166 个都在 `/- -/` 里，合法。
+
+## 4. 方法学自陈（本项目自己也要被审计）
+
+本轮我**三次推翻自己的中间结论**，全部记录在此，不删：
+
+1. **第一版 harness 报"252 个文件编译通过"** → 假象：其中多数是 **0 字节空文件**（空文件当然编译通过），且声明正则漏了 `protected theorem`（严格 44,000 vs 宽松 83,000，漏 47%）。已重写为 v2，空文件/占位文件单独计类、**不得记为成果**。
+2. **我据 `unexpected token '\'` 断言"LaTeX 混入 Lean"** → 错。真实原因是 `-/\n` 转义污染。而且我那次 LaTeX 扫描的正则写成了 `\\\\`（匹配两个反斜杠），报"0 个文件"属**假阴性**，不能当证据。
+3. **`import_glued_after_token=66,253`** → 正则把正常换行算进去了。精确重测后是 **21**。
+4. **局限**：抽样时每目录只枚举前 400 个文件，且 `os.walk` 顺序非随机，故 9% 是**有偏估计**；空文件判定只看 `strip()`；`import` 检测基于正则而非 Lean 的 AST。
+
+## 5. 这些结论意味着什么
+
+- 语料的**规模**（14 万文件、2,600 万声明关键词）**不等于**任何已验证内容。这与 `DEVELOPMENT_DIRECTIONS.md` 自己写的"操作数/文件数≠真实性指标"一致——现在有了量化版。
+- 97.75% 的文件处于 **"从未编译、当前不可验证"** 状态：既不能说它对，也不能说它错。诚实档位是 **self-reported**，不是 `machine_checked`。
+- 唯一在本机可判定的含定理子集，**8/8 编译失败**。
+- 生态里**真正确过**的是另外两个小内核：`Synthesis.lean`（0 `sorry`，公理足迹仅 `propext/Classical.choice/Quot.sound`）与 `ScaleKill.lean`（**不依赖任何公理**）——它们只用 Std/core，能在无 mathlib 的机器上真编译。
+
+## 6. 修复路线（按性价比）
+
+1. **一行修**：把 30 个文件里的字面 `-\n` 还原成换行（+21 处 glued import）→ 使这些文件至少能解析。
+2. **CI 真编译**（本仓 `.github/workflows/lean-compile-check.yml` 已给出可直接搬到 TOE-SYLVA 的版本）：用 `leanprover-community/setup-mathlib` 建依赖，对**有界 roots 子集**跑 `lake build`，把"grep sorry"换成"Lean 接受/拒绝"。**这一步才把 self-reported 变成 machine_checked。**
+3. **空文件治理**：3,158 个空 `.lean` 应从"成果计数"里剔除或明确标注——它们贡献文件数，不贡献任何定理。
+4. 只有 2 落地后，"我们有多少定理被机器接受"才有资格出现在任何对外文档里。
+
+## 7. 复现
+
+```bash
+# 全部只读；本机需 elan + leanprover/lean4:v4.29.0（仓库 pin 的版本）
+python scan_roots.py        # 项目结构 / 依赖 / 标记计数
+python compile_baseline.py  # 分层：空/占位/仅定义/含定理 -> 真编译判定
+python defect_precise.py    # 精确缺陷计数 + 依赖墙直接证据
+python syntax_sample.py     # Mathlib 依赖文件的分层抽样判定
+```
+原始输出见 `results/`（JSON，逐文件可追）。目录路径写死为本地克隆位置，换机需改 `ROOT`。
+
+---
+
+**License**：Apache-2.0（与被审计仓库 TOE-SYLVA 的 `Synthesis`/`evidence-schema` 治理件一致）
+**状态**：Under Suspicion —— 本文所有数字都由脚本产出、可被重跑推翻；若你的环境有 mathlib 并能 `lake build` 通过，请把结果提上来，我据此把档位改判为 `machine_checked` 并保留本次记录。
