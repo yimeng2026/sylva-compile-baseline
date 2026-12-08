@@ -1,0 +1,55 @@
+{
+  "files_scanned": 142037,
+  "literal_backslash_n": 30,
+  "literal_backslash_t": 0,
+  "markdown_separators": 66172,
+  "emoji_present": 9,
+  "latex_commands": 0,
+  "import_glued_after_token": 66253,
+  "no_line_start_import": 3173,
+  "empty_files": 3158,
+  "examples": {
+    "literal_backslash_n": [
+      {
+        "file": "EllipticCurveReduction.lean",
+        "ctx": "11 - 3)x = x³ - x² - βx\\n    -/\\n\\ndef beta : �?:= 2 ^ 202711 - 3\\n\\n/- T"
+      },
+      {
+        "file": "Main_legacy.lean",
+        "ctx": " SylvaFormalization library\\n-/\\n\\nimport Mathlib\\nimport SylvaFormaliza"
+      },
+      {
+        "file": "Complexity\\CookLevin_theorem.lean",
+        "ctx": "===========================\\n-/\\n\\nimport Mathlib\\nimport Mathlib.Comput"
+      },
+      {
+        "file": "CondensedMatter\\CrystalStructure.lean",
+        "ctx": "、Wyckoff位置\\n作者：SYLVA\\n版本：v1.0\\n-/\\n\\nimport Mathlib\\n\\nnamespace CrystalStr"
+      },
+      {
+        "file": "CondensedMatter\\Superconductivity_Meta_Theorem.lean",
+        "ctx": "/-\\n======================================"
+      },
+      {
+        "file": "CondensedMatter\\Superconductivity_Symmetry_Classification.lean",
+        "ctx": "论\\n- Ten-fold way分类\\n- 各向异性分析\\n-/\\n\\nimport Mathlib\\nimport Mathlib.Repres"
+      }
+    ],
+    "latex_commands": [],
+    "markdown_separators": [
+      "BCSTherory.lean",
+      "ChernSimons.lean",
+      "ComplexityPhysicalSystems.lean",
+      "CondensedMatter.lean"
+    ],
+    "import_glued_after_token": [
+      "BCSTherory.lean",
+      "BerryConnection.lean",
+      "BerryCurvature.lean",
+      "BlochTheorem.lean",
+      "ChernNumber.lean",
+      "ChernSimons.lean"
+    ]
+  },
+  "population_note": "head = first 6000 chars of each file; all five defect classes appear near the top of a file when present"
+}
