@@ -110,3 +110,9 @@ python syntax_sample.py     # Mathlib 依赖文件的分层抽样判定
 同一次运行上，既有 `Core Sorry Audit` 与 `Lean Core Build (four audited targets)` 仍为 success - 这精确说明了旧绿灯为什么不能当作"已被 Lean 接受"。
 
 详见 `results/ci_compile_evidence.md` 与 `results/repair_verification.json`（28/30 文件经修复后达到"可解析、仅缺依赖"状态；2 个仍有其它语法缺陷，未纳入）。
+
+## 10. 负结果与指标自纠（2026-12-08）
+
+第二轮修复前先逐项审计，发现**模式 census 虚报**：50 个命中文件里只有 2 个真正解析失败，48 个正常（`-\n` 在块注释里、`import` 出现在注释行）。因此**没有提交第二批文件修改**——按旧指标动手就会去改 48 个本来正常的文件。
+
+同时 round 1 的效果被独立观测到：main 上 `import Mathlib` 生效文件 22,142 → **22,159（+17）**，解析阻塞文件从 8 → **2**。指标修正见 TOE-SYLVA PR #22，明细见 `results/NEGATIVE-RESULT-metric.md` 与 `results/metric_audit.json`。
