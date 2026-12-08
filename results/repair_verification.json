@@ -1,0 +1,221 @@
+{
+  "rule": "DEPS_ONLY iff no parse-class marker and >=1 dependency marker",
+  "total": 30,
+  "after_tally": {
+    "DEPS_ONLY": 28,
+    "PARSE_ERROR": 2
+  },
+  "repair_proven_parse_clean": 28,
+  "rows": [
+    {
+      "file": "Complexity/CookLevin_theorem.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__Complexity__CookLevin_theorem.lean:20:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__Complexity__CookLevin_theorem.lean:18:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "CondensedMatter/CrystalStructure.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__CondensedMatter__CrystalStructure.lean:10:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__CondensedMatter__CrystalStructure.lean:8:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "CondensedMatter/Superconductivity_Meta_Theorem.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__CondensedMatter__Superconductivity_Meta_Theorem.lean:37:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__CondensedMatter__Superconductivity_Meta_Theorem.lean:1:974: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "CondensedMatter/Superconductivity_Symmetry_Classification.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__CondensedMatter__Superconductivity_Symmetry_Classification.lean:15:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__CondensedMatter__Superconductivity_Symmetry_Classification.lean:13:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "EllipticCurveReduction.lean",
+      "before": "DEPS_ONLY",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__EllipticCurveReduction.lean:30:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__EllipticCurveReduction.lean:30:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "Main_legacy.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__Main_legacy.lean:6:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__Main_legacy.lean:4:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "MathematicalTools/CP004.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__MathematicalTools__CP004.lean:27:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__MathematicalTools__CP004.lean:25:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "MathematicalTools/CP004_B2.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__MathematicalTools__CP004_B2.lean:9:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__MathematicalTools__CP004_B2.lean:7:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "MathematicalTools/DynamicalSystem.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__MathematicalTools__DynamicalSystem.lean:10:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__MathematicalTools__DynamicalSystem.lean:8:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "MathematicalTools/EmergentMath.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__MathematicalTools__EmergentMath.lean:24:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__MathematicalTools__EmergentMath.lean:22:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "MathematicalTools/GF3Advanced.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__MathematicalTools__GF3Advanced.lean:41:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__MathematicalTools__GF3Advanced.lean:39:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "MathematicalTools/LocalGlobalTemplate.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__MathematicalTools__LocalGlobalTemplate.lean:29:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__MathematicalTools__LocalGlobalTemplate.lean:27:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "MathematicalTools/ProvingTechniques.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__MathematicalTools__ProvingTechniques.lean:58:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__MathematicalTools__ProvingTechniques.lean:56:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "MathematicalTools/Renormalization_Group_Formalization.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__MathematicalTools__Renormalization_Group_Formalization.lean:24:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__MathematicalTools__Renormalization_Group_Formalization.lean:22:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "Meta/GravitationalField.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__Meta__GravitationalField.lean:25:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__Meta__GravitationalField.lean:23:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "Meta/MathAgent.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__Meta__MathAgent.lean:14:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__Meta__MathAgent.lean:12:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "MillenniumProblems/BSD.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__MillenniumProblems__BSD.lean:17:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__MillenniumProblems__BSD.lean:15:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "NumberTheory/NumericalZeros.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__NumberTheory__NumericalZeros.lean:27:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__NumberTheory__NumericalZeros.lean:25:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "NumberTheory/ZetaVerifier.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__NumberTheory__ZetaVerifier.lean:17:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__NumberTheory__ZetaVerifier.lean:15:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "Superconductivity/RadiationTracker.lean",
+      "before": "PARSE_ERROR",
+      "after": "PARSE_ERROR",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__Superconductivity__RadiationTracker.lean:217:5: warning: unused variable `config`",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__Superconductivity__RadiationTracker.lean:19:21: error: unexpected token '\\'; expected '#guard_msgs', 'abbrev', 'add_decl_doc', 'axiom', 'binder_predicate', 'builti"
+    },
+    {
+      "file": "Superconductivity/Superconductivity_Material_Derivation.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__Superconductivity__Superconductivity_Material_Derivation.lean:22:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__Superconductivity__Superconductivity_Material_Derivation.lean:20:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "Superconductivity/Superconductivity_Pairing_Framework.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__Superconductivity__Superconductivity_Pairing_Framework.lean:25:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__Superconductivity__Superconductivity_Pairing_Framework.lean:23:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "SylvaInfrastructure/SylvaTestSuiteComplete.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__SylvaInfrastructure__SylvaTestSuiteComplete.lean:22:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__SylvaInfrastructure__SylvaTestSuiteComplete.lean:20:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "Tests/SylvaTestSuite.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__Tests__SylvaTestSuite.lean:6:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__Tests__SylvaTestSuite.lean:4:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "Tests/TestSuite.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__Tests__TestSuite.lean:12:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__Tests__TestSuite.lean:10:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "Tests/VerificationTests.lean",
+      "before": "PARSE_ERROR",
+      "after": "PARSE_ERROR",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__Tests__VerificationTests.lean:10:2: error: unexpected identifier; expected command",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__Tests__VerificationTests.lean:10:2: error: unexpected identifier; expected command"
+    },
+    {
+      "file": "Tests/sylva_auto_proofs.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__Tests__sylva_auto_proofs.lean:15:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__Tests__sylva_auto_proofs.lean:13:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "Tests/sylva_test_suite.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__Tests__sylva_test_suite.lean:6:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__Tests__sylva_test_suite.lean:4:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "Tutorial/BasicTutorial.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__Tutorial__BasicTutorial.lean:39:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__Tutorial__BasicTutorial.lean:37:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "Tutorial/SylvaExamples.lean",
+      "before": "PARSE_ERROR",
+      "after": "DEPS_ONLY",
+      "after_msg": "D:\\Synthesis\\leanbase\\repaired\\new__Tutorial__SylvaExamples.lean:17:0: error: unknown module prefix 'Mathlib'",
+      "before_msg": "D:\\Synthesis\\leanbase\\repaired\\orig__Tutorial__SylvaExamples.lean:15:2: error: unexpected token '\\'; expected command"
+    }
+  ]
+}
