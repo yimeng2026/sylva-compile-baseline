@@ -1,0 +1,611 @@
+{
+  "sampled": 100,
+  "tally": {
+    "SYNTAX_ERROR": 9,
+    "NEEDS_MATHLIB": 91
+  },
+  "rate_syntax_broken": 0.09,
+  "results": [
+    {
+      "file": "Meta\\GravitationalField.lean",
+      "cls": "SYNTAX_ERROR",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Meta\\GravitationalField.lean:23:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "CondensedMatter\\Superconductivity.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\CondensedMatter\\Superconductivity.lean:10:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "SYLVA_AdvancedAtomicPhysics6.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\SYLVA_AdvancedAtomicPhysics6.lean:13:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "NPClass\\PSubNP.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\NPClass\\PSubNP.lean:19:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "CookLevin\\SAT.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\CookLevin\\SAT.lean:20:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "CourseChain\\Zp.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\CourseChain\\Zp.lean:30:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "NPClass\\Basic.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\NPClass\\Basic.lean:16:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "Renormalization\\RGEquations.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Renormalization\\RGEquations.lean:11:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "QuantumChemistry\\QuantumPhotosynthesis.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\QuantumChemistry\\QuantumPhotosynthesis.lean:15:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "MillenniumProblems\\BSD.lean",
+      "cls": "SYNTAX_ERROR",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\MillenniumProblems\\BSD.lean:15:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "Renormalization\\Loops.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Renormalization\\Loops.lean:9:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Project\\TOESylva\\Solutions\\SYLVADynamics.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Project\\TOESylva\\Solutions\\SYLVADynamics.lean:7:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "CondensedMatter\\Hubbard.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\CondensedMatter\\Hubbard.lean:10:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "SYLVA_AdvancedAlgebra17.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\SYLVA_AdvancedAlgebra17.lean:13:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "FourForcesUnification_REVISED.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\FourForcesUnification_REVISED.lean:24:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "Cosmology\\Inflation.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Cosmology\\Inflation.lean:10:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "GaugeTheory\\YangMills.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\GaugeTheory\\YangMills.lean:12:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "GaugeTheory\\Basic.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\GaugeTheory\\Basic.lean:11:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "Cosmology\\FLRW.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Cosmology\\FLRW.lean:10:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "Computability\\CNFEncoding.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Computability\\CNFEncoding.lean:37:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "SYLVA_AdvancedAtomicPhysics12.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\SYLVA_AdvancedAtomicPhysics12.lean:13:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Solutions\\SYLVADynamics_ConservationLaws.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Solutions\\SYLVADynamics_ConservationLaws.lean:18:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "SYLVA_AbelianVarieties27.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\SYLVA_AbelianVarieties27.lean:11:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "StringTheory\\Spectrum.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\StringTheory\\Spectrum.lean:11:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Solutions\\HiggsPotential.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Solutions\\HiggsPotential.lean:13:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "NumberTheory\\EntropyGapSpectral.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\NumberTheory\\EntropyGapSpectral.lean:51:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Solutions\\TopologicalInsulator_Theorems.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Solutions\\TopologicalInsulator_Theorems.lean:15:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "SYLVA_AdSCFT714.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\SYLVA_AdSCFT714.lean:11:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "MillenniumProblems\\NavierStokes.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\MillenniumProblems\\NavierStokes.lean:16:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Project\\TOESylva\\Solutions\\PhysicalConstants.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Project\\TOESylva\\Solutions\\PhysicalConstants.lean:7:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "SylvaInfrastructure\\Constants.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\SylvaInfrastructure\\Constants.lean:1:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Project\\TOESylva\\Solutions\\NetworkScience.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Project\\TOESylva\\Solutions\\NetworkScience.lean:7:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "InformationGeometry\\NaturalGradient.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\InformationGeometry\\NaturalGradient.lean:10:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "NumberTheory\\ZetaVerifier.lean",
+      "cls": "SYNTAX_ERROR",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\NumberTheory\\ZetaVerifier.lean:15:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "QuantumChemistry\\HuckelModel.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\QuantumChemistry\\HuckelModel.lean:32:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "CourseChain\\Qp.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\CourseChain\\Qp.lean:30:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "StringTheory\\Duality.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\StringTheory\\Duality.lean:11:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "CourseChain\\Dedekind.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\CourseChain\\Dedekind.lean:27:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "PvsNP\\RazborovSmolensky.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\PvsNP\\RazborovSmolensky.lean:24:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Solutions\\BerryKubo_ChernTopology.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Solutions\\BerryKubo_ChernTopology.lean:12:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "StringTheory\\Basic.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\StringTheory\\Basic.lean:10:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "Complexity\\CookLevin_theorem.lean",
+      "cls": "SYNTAX_ERROR",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Complexity\\CookLevin_theorem.lean:18:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "TOE_SYLVA_Project\\TOESylva\\Solutions\\NumberTheoryResults.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Project\\TOESylva\\Solutions\\NumberTheoryResults.lean:7:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Project\\TOESylva\\Solutions\\Renormalization.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Project\\TOESylva\\Solutions\\Renormalization.lean:7:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Project\\TOESylva\\Solutions\\StringTheory.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Project\\TOESylva\\Solutions\\StringTheory.lean:7:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "Renormalization\\Basic.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Renormalization\\Basic.lean:12:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Project\\TOESylva\\Solutions\\OptimalControl.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Project\\TOESylva\\Solutions\\OptimalControl.lean:7:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "InformationGeometry\\FisherMetric.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\InformationGeometry\\FisherMetric.lean:10:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Project\\TOESylva\\Solutions\\SYLVACore.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Project\\TOESylva\\Solutions\\SYLVACore.lean:7:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Solutions\\NetworkScience_ThreeModels.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Solutions\\NetworkScience_ThreeModels.lean:12:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Project\\TOESylva\\Solutions\\Cosmology.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Project\\TOESylva\\Solutions\\Cosmology.lean:7:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "CondensedMatter\\BandTheory.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\CondensedMatter\\BandTheory.lean:10:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "Meta\\MathAgent.lean",
+      "cls": "SYNTAX_ERROR",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Meta\\MathAgent.lean:12:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "MathematicalTools\\CP004.lean",
+      "cls": "SYNTAX_ERROR",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\MathematicalTools\\CP004.lean:25:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "SYLVA_AdvancedAnalysis2.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\SYLVA_AdvancedAnalysis2.lean:13:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Solutions\\TOE_SYLVA_axiom_to_theorem_batch1.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Solutions\\TOE_SYLVA_axiom_to_theorem_batch1.lean:25:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "GaugeTheory\\Instanton.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\GaugeTheory\\Instanton.lean:12:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "Cosmology\\DarkEnergy.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Cosmology\\DarkEnergy.lean:10:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "QuantumChemistry\\PartitionFunction.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\QuantumChemistry\\PartitionFunction.lean:33:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TopologicalInsulator\\ChernNumber.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TopologicalInsulator\\ChernNumber.lean:11:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "NumberTheory\\NumericalZeros.lean",
+      "cls": "SYNTAX_ERROR",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\NumberTheory\\NumericalZeros.lean:25:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "TOE_SYLVA_Solutions\\BerryPhase_GaugeInvariance.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Solutions\\BerryPhase_GaugeInvariance.lean:18:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "Computability\\CookLevin.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Computability\\CookLevin.lean:22:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "Computability\\TM1Extended.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Computability\\TM1Extended.lean:16:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "Tests\\sylva_auto_proofs.lean",
+      "cls": "SYNTAX_ERROR",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Tests\\sylva_auto_proofs.lean:13:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "MathematicalTools\\CP004_B2.lean",
+      "cls": "SYNTAX_ERROR",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\MathematicalTools\\CP004_B2.lean:7:2: error: unexpected token '\\'; expected command"
+    },
+    {
+      "file": "SYLVA_AdvancedCodingTheory15.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\SYLVA_AdvancedCodingTheory15.lean:13:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Solutions\\BerryCurvature_GaugeInvariance.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Solutions\\BerryCurvature_GaugeInvariance.lean:32:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Project\\TOESylva\\Solutions\\MillenniumProblems.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Project\\TOESylva\\Solutions\\MillenniumProblems.lean:7:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "SYLVA_AdSCFT412.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\SYLVA_AdSCFT412.lean:11:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "GaugeTheory\\Connection.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\GaugeTheory\\Connection.lean:12:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "StringTheory\\Branes.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\StringTheory\\Branes.lean:10:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Solutions\\BerryConnection_GaugeTransformationLaw.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Solutions\\BerryConnection_GaugeTransformationLaw.lean:15:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Solutions\\OptimalControl_Theorems.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Solutions\\OptimalControl_Theorems.lean:14:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Project\\TOESylva\\Solutions\\SATComplexity.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Project\\TOESylva\\Solutions\\SATComplexity.lean:7:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "Cosmology\\Perturbations.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Cosmology\\Perturbations.lean:10:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TopologicalInsulator\\Basic.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TopologicalInsulator\\Basic.lean:11:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "QuantumChemistry\\QuantumMasterEquation.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\QuantumChemistry\\QuantumMasterEquation.lean:31:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "CondensedMatter\\TJModel.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\CondensedMatter\\TJModel.lean:10:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Solutions\\ThreeSAT_NPComplete.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Solutions\\ThreeSAT_NPComplete.lean:21:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "CourseChain\\Dirichlet.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\CourseChain\\Dirichlet.lean:27:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "GaugeTheory\\Basic_Theorem_Batch.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\GaugeTheory\\Basic_Theorem_Batch.lean:14:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "PhysicalChemistry\\ReactionNetwork.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\PhysicalChemistry\\ReactionNetwork.lean:21:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "SylvaInfrastructure\\Basic.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\SylvaInfrastructure\\Basic.lean:16:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Solutions\\EXECUTION_Wave1_CompleteProofs.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Solutions\\EXECUTION_Wave1_CompleteProofs.lean:14:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "SYLVA_AdvancedCodingTheory16.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\SYLVA_AdvancedCodingTheory16.lean:13:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "InformationGeometry\\Divergence.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\InformationGeometry\\Divergence.lean:10:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TopologicalInsulator\\Z2Invariant.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TopologicalInsulator\\Z2Invariant.lean:11:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "StandardModel\\Basic.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\StandardModel\\Basic.lean:10:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "SYLVA_AdvancedChaosTheory7.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\SYLVA_AdvancedChaosTheory7.lean:13:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TOE_SYLVA_Project\\TOESylva\\Solutions\\BCSSuperconductivity.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TOE_SYLVA_Project\\TOESylva\\Solutions\\BCSSuperconductivity.lean:7:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "InformationGeometry\\StatMech.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\InformationGeometry\\StatMech.lean:10:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "CookLevin\\Reduction.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\CookLevin\\Reduction.lean:23:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "TopologicalInsulator\\KTheory.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\TopologicalInsulator\\KTheory.lean:12:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "QuantumChemistry\\Hamiltonian.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\QuantumChemistry\\Hamiltonian.lean:27:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "SYLVA_ActuarialScience29.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\SYLVA_ActuarialScience29.lean:11:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "Renormalization\\EFT.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\Renormalization\\EFT.lean:11:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "NPClass\\PolynomialTime.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\NPClass\\PolynomialTime.lean:16:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "MathematicalTools\\ProofPatternLibrary.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\MathematicalTools\\ProofPatternLibrary.lean:27:0: error: unknown module prefix 'Mathlib'"
+    },
+    {
+      "file": "CondensedMatter\\Topological.lean",
+      "cls": "NEEDS_MATHLIB",
+      "exit": 1,
+      "first": "C:\\mwtmp\\gh\\slim\\sylva_formalization\\SylvaFormalization\\CondensedMatter\\Topological.lean:10:0: error: unknown module prefix 'Mathlib'"
+    }
+  ],
+  "method": "round-robin over directories, random within directory, seed=20261208"
+}
