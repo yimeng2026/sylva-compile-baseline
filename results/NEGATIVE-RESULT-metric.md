@@ -35,3 +35,38 @@ TOE-SYLVA PR **#22** 把 census 换成：
 ## 可复算
 - 逐项结果：`results/metric_audit.json`（本 PR 附）
 - 生成脚本：`scripts/audit_metric.py`
+
+
+---
+
+## ⚠️ 更正（2026-12-09 晚）：本文的核心数字是遮蔽型失明造成的低估
+
+本文原称「50 个模式命中里 **48 个解析正常，只有 2 个真阻塞**」，并给出 `DEPS_ONLY` 分类。
+**这个分类不成立**：`lean <file>` 在 import 无法解析时会**停止解析文件后续内容**，
+所以"只有依赖错误"并不代表"语法没问题"，只代表"**没有给出语法判定**"。
+
+合成对照（同 toolchain `leanprover/lean4:v4.29.0`）：
+
+| 输入 | 带 import | 删除 import 整行后 |
+|---|---|---|
+| 不可解 import + 后文语法错 | 仅 `unknown module prefix 'Mathlib'` | **报出语法错** |
+| 不可解 import + 语法正常 | 仅 import 错 | 无语法错（不误报） |
+
+改用删除 import 的测法后，对 main（`7e6cb254ec`）确定性抽样 83 个文件实测：
+**3 个语法损坏 / 80 个无语法错 / decisive 覆盖率 1.000 / 91 秒**：
+
+| 文件 | 语法诊断数 |
+|---|---|
+| `MathematicalTools/LocalGlobalTemplate.lean` | 45 |
+| `SYLVA_ActuarialMath.lean` | 6 |
+| `Tutorial/BasicTutorial.lean` | 5 |
+
+后两个正是本文当时当作对照的文件。原始逐项数据见 `results/strip_census_sample.json`。
+
+**仍然成立的结论**：
+1. 模式普查（任意字面 `\n` / 任意 `import` 前缀行）**确实虚报**——字面 `-\n` 多落在块注释内，无害；
+2. 因此当时**没有提交第二批文件修改**，这个决定是对的；
+3. `RadiationTracker.lean` 的修复有效（57 错 → 0、退出码 1 → 0）——该测试里 `import Lean` 可解，不受遮蔽影响。
+
+**方法论收获**：分阶段流水线（解析→ elaboration→ 求值）里，**上游失败会静默下游检测**。
+"未发现缺陷"必须附上"该检测在什么条件下才会生效 + 满足条件的样本占比"。
