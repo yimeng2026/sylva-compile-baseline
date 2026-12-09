@@ -1,0 +1,33 @@
+{
+  "sampled": 83,
+  "broken": 3,
+  "clean": 80,
+  "timeouts": 0,
+  "fraction_broken": 0.0361,
+  "items": [
+    {
+      "file": "SYLVA_ActuarialMath.lean",
+      "n": 6,
+      "first": [
+        22,
+        "D:\\Synthesis\\leanbase\\strip_probe\\s13.lean:22:58: error: unexpected token '/--'; expected '#guard_msgs', 'abbrev', 'add_decl_doc', 'axiom', 'binder_predicate', "
+      ]
+    },
+    {
+      "file": "Tutorial/BasicTutorial.lean",
+      "n": 5,
+      "first": [
+        349,
+        "D:\\Synthesis\\leanbase\\strip_probe\\s81.lean:349:4: error: unexpected token '\\'; expected command"
+      ]
+    },
+    {
+      "file": "MathematicalTools/LocalGlobalTemplate.lean",
+      "n": 45,
+      "first": [
+        70,
+        "D:\\Synthesis\\leanbase\\strip_probe\\s82.lean:70:33: error: unexpected token ')'; expected term"
+      ]
+    }
+  ]
+}
