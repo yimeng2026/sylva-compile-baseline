@@ -1,0 +1,2017 @@
+{
+ "real": [
+  {
+   "file": "Complexity/CookLevin_theorem.lean",
+   "diags": 20,
+   "inA": true,
+   "inB": false
+  },
+  {
+   "file": "CondensedMatter/Superconductivity_Meta_Theorem.lean",
+   "diags": 11,
+   "inA": true,
+   "inB": false
+  },
+  {
+   "file": "CondensedMatter/Superconductivity_Symmetry_Classification.lean",
+   "diags": 32,
+   "inA": true,
+   "inB": false
+  },
+  {
+   "file": "EllipticCurveReduction.lean",
+   "diags": 4,
+   "inA": true,
+   "inB": false
+  },
+  {
+   "file": "MathematicalTools/CP004.lean",
+   "diags": 14,
+   "inA": true,
+   "inB": false
+  },
+  {
+   "file": "MathematicalTools/DynamicalSystem.lean",
+   "diags": 6,
+   "inA": true,
+   "inB": false
+  },
+  {
+   "file": "MathematicalTools/EmergentMath.lean",
+   "diags": 45,
+   "inA": true,
+   "inB": false
+  },
+  {
+   "file": "MathematicalTools/LocalGlobalTemplate.lean",
+   "diags": 15,
+   "inA": true,
+   "inB": false
+  },
+  {
+   "file": "MathematicalTools/Renormalization_Group_Formalization.lean",
+   "diags": 46,
+   "inA": true,
+   "inB": false
+  },
+  {
+   "file": "Meta/MathAgent.lean",
+   "diags": 62,
+   "inA": true,
+   "inB": false
+  },
+  {
+   "file": "SAT.lean",
+   "diags": 9,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_AbelianCategories.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_AbelianVarieties.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ActuarialMath.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_AdS3QuantumGravity.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_AdelesIcosians.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Aesthetics.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_AlgebraicGeometry10.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_AlgebraicGeometry5.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_AlgebraicTopology11.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_AlgebraicTopology6.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_AlgorithmicInformation.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_AlgorithmicInformation2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Amplituhedron.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_AnthropicPrinciple.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_AnyonTheory.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ArithmeticGeometry.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ArithmeticGeometry2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ArtificialIntelligence3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_AsymptoticSafety.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_AutomorphicForms.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_AutonomousSystems3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_BSDConjecture.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_BerryCurvature.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_BerryPhase.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_BifurcationTheory.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Biophysics.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Biophysics2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Biophysics3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_BirationalGeometry.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_BlockchainMath.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_BraidGroups.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_BraidGroups2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_BraidGroups4.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_BraidGroups5.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_BuildVerification.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CalibratedGeometry.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Categorification.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CategoryTheoryLogic.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CausalSetTheory.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CausalTriangulation.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CelestialHolography.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CelestialMechanics.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CertifiedAlgorithms.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CertifiedComputation.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ChaosTheory.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ChernInsulators.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CircuitComplexity.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ClassFieldTheory.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CodingTheory.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CognitiveArchitectures3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CognitiveArchitectures4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CognitiveScience.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CognitiveScience3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CohomologicalAlgebra.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Combinatorics.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ComplexAnalysis3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ComplexAnalysis8.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ComplexDynamics.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ComplexNetworks.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ComplexNetworks2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ComplexNetworks3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ComputabilityTheory.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ComputationalComplexity2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ComputationalHarmonicAnalysis.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ComputerVision.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ComputerVision4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ConcurrencyTheory.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ConformalFieldTheory.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ConformalFieldTheory4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ConsciousnessStudies2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ConstructiveLogic.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ControlTheory.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CosmologicalConstant2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CrossModuleConsistency.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_CrossValidation.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Cryptography.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Cryptography2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DarkEnergyTheory.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DarkMatterTheory.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DataScience.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DataScience3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DecisionTheory.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DeepLearning.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DeepLearning4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DependentTypeTheory.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DerivedAlgebraicGeometry.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DerivedAlgebraicGeometry2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DerivedCategories.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DifferentialCohomology.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DifferentialGeometry10.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DifferentialGeometry5.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DiophantineGeometry.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DistributedSystems.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DoubleCopy.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_DynamicalSystems.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Econophysics.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Econophysics2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Econophysics3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_EllipticCohomology.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_EllipticCurves.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_EnrichedCategories.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Epistemology.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ErgodicTheory3.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_EvolutionaryDynamics.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_EvolutionaryDynamics2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_EvolutionaryDynamics3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ExperimentalVerification.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_FalsifiabilityFormal.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_FinancialMathematics.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_FineStructure.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_FiniteElement.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_FlatSpaceHolography.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_FormalVerification.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_FractionalStatistics.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_FunctionalAnalysis10.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_FunctionalAnalysis5.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_GaloisRepresentations.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_GameTheory3.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_GameTheory4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_GameTheory5.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_GameTheoryAdvanced.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_GaugeGravity.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_GaugeTheory.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_GaugeTheory2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_GaugeTheory4.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_GaugeTheory5.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_GeometricAnalysis.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_GeometricAnalysis4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_GeometricAnalysis9.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_GeometricFlows.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_GeometricInvariantTheory.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_GeometricMeasureTheory.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_HamiltonianDynamics.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_HarmonicAnalysis5.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_HarmonicAnalysis9.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Hermeneutics.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_HighPerformanceComputing.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_HigherCategoryTheory2.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_HigherStacks.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_HodgeTheory2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_HomologicalAlgebra.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_HomomorphicEncryption.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_HyperbolicDynamics.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_InfinityCategories.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_InflationaryCosmology.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_InformationGeometry2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_InformationTheory2.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_IntegrableSystems.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_InternalCategories.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_IwasawaTheory.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_KAMTheory.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_KahlerRicciFlow.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_KnotTheory.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_KnotTheory3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_KnotTheory5.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_KnotTheory6.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_KolmogorovComplexity.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_LanglandsProgram.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_LinearLogic.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_LowDimensionalTopology.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_MachineLearning4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_MachineLearningMath.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_MajoranaFermions.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_MathematicalPhysics2.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_MathlibBridge.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_MetaTheorems.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Metaethics.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_MinimalSurfaces.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Modality.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ModelTheory.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ModularForms.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ModuliSpaces.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_MongeAmpere.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_MonoidalCategories.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_MonteCarlo.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_MotivicIntegration.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_MultiverseMathematics.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_NaturalLanguageProcessing.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_NaturalLanguageProcessing3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_NetworkInformation.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_NetworkScience.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_NetworkScience2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_NetworkScience3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_NeuralNetworksTheory.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_NeuroscienceMath2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_NeuroscienceMath3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_NonlinearDynamics.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_NumberTheory10.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_NumberTheory5.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_NumericalAnalysis.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_NumericalPDE.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ObservationalPredictions.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Ontology.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_OperationsResearch.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_OperationsResearch2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Optimization2.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ParallelAlgorithms.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_PerfectoidSpaces.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Phenomenology.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_PhilosophyOfMathematics.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_PhilosophyOfMind.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_PhilosophyOfPhysics.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_PhilosophyOfScience.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_PhysicalConstants.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_PlateauProblem.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_PositiveGeometry.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_PostQuantumCrypto.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_PredictionCalculus.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ProbabilityTheory.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ProbabilityTheory4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ProofAutomation.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ProofMetrics.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ProofTheory2.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_PublicationReady.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumAlgorithms4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumAlgorithms7.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumCausalModels.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumChannels.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumCommunication.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumComplexity.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumComputing.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumComputing4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumComputing7.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumCryptography.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumCryptography4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumCryptography7.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumEntanglement.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumErrorCorrection.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumErrorCorrection4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumErrorCorrection7.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumFieldTheory4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumGames.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumGravity2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumGravity5.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumGroups.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumGroups3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumGroups5.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumGroups6.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumHallEffect.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumInformation.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumInformation4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumInformation7.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumInternet2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumInternet5.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumMachineLearning.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumMetrics.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumMetrology4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumMetrology7.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumNetworks2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumNetworks5.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumReferenceFrames.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumResourceTheory.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumSensing.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumSensing3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumSensing6.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumShannon2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumSimulation3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumSimulation6.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_QuantumTomography.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_RealAnalysis3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_RealAnalysis8.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_RecursionTheory.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ReinforcementLearning.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ReinforcementLearning4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ReverseMathematics.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_RicciFlow.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_RiemannHypothesis.lean",
+   "diags": 5,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_RiemannRoch.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_RiemannSurfaces.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_RigorousProofs.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Robotics4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_RoboticsMath.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_SMatrixTheory.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ScatteringAmplitudes.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ScientificComputing.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ScientificComputing3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_SemiRigorousProofs.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_SetTheory2.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_ShimuraVarieties.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_SignalProcessing.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Sociophysics.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Sociophysics2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Sociophysics3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_SpectralMethods.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_StableInfinityCategories.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Stacks.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_StringPhenomenology.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_StringTheory10.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_StringTheory4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_StringTheory8.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_StringTheory9.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Supersymmetry.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Supersymmetry4.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_SupplyChain.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_Swampland.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_SymmetryProtectedPhases.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_SystemsBiology.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_SystemsBiology2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_SystemsBiology3.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_TacticLibrary.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_TensorCategories.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_TopologicalFieldTheory.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_TopologicalFieldTheory2.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_TopologicalFieldTheory5.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_TopologicalFieldTheory6.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_TopologicalInsulators.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_TopologicalOrder.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_TopologicalQuantumComputing.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_TriangulatedCategories.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_TwistorParticles.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_TwistorTheory.lean",
+   "diags": 8,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_VanishingTheorems.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_YamabeProblem.lean",
+   "diags": 7,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "SYLVA_pAdicAnalysis.lean",
+   "diags": 6,
+   "inA": false,
+   "inB": true
+  },
+  {
+   "file": "Superconductivity/Superconductivity_Material_Derivation.lean",
+   "diags": 17,
+   "inA": true,
+   "inB": false
+  },
+  {
+   "file": "Superconductivity/Superconductivity_Pairing_Framework.lean",
+   "diags": 19,
+   "inA": true,
+   "inB": false
+  },
+  {
+   "file": "Tests/sylva_auto_proofs.lean",
+   "diags": 3,
+   "inA": true,
+   "inB": false
+  },
+  {
+   "file": "Tutorial/BasicTutorial.lean",
+   "diags": 5,
+   "inA": true,
+   "inB": false
+  }
+ ],
+ "pending": [
+  {
+   "file": "MathematicalTools/ProvingTechniques.lean",
+   "diags": 2,
+   "notation": [
+    "∑"
+   ],
+   "binder": true,
+   "norm": false
+  },
+  {
+   "file": "MillenniumProblems/BSD.lean",
+   "diags": 11,
+   "notation": [
+    "•",
+    "∑"
+   ],
+   "binder": true,
+   "norm": false
+  },
+  {
+   "file": "NumberTheory/NumericalZeros.lean",
+   "diags": 12,
+   "notation": [
+    "∑"
+   ],
+   "binder": true,
+   "norm": false
+  },
+  {
+   "file": "SYLVA_QuantumInformationUnity.lean",
+   "diags": 6,
+   "notation": [
+    "∑"
+   ],
+   "binder": true,
+   "norm": false
+  }
+ ]
+}
