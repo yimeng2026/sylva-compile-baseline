@@ -124,3 +124,11 @@ python syntax_sample.py     # Mathlib 依赖文件的分层抽样判定
 详见 `results/DEFECT-CLASS-mojibake.md`（含建议的 CI mojibake 检测规则）。
 
 明细见 `results/mojibake-census.md`：live 树仅 1 个命中、检测器 0 误报（24,811 文件）、另有 73 个「派生副本」命名文件（`_amputated` 36 / `_fixed` 15 / `_filled` 12 …）。
+
+## 🔗 关联项目
+
+| 项目 | 关系 |
+|---|---|
+| [garden-meta-audit](https://github.com/yimeng2026/garden-meta-audit) | CI 审计对象 |
+
+**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
