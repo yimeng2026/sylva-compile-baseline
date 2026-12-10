@@ -26,7 +26,7 @@
 | 这 8 个的编译结果 | **8 个全部 COMPILE_ERROR** | **0 个通过** |
 | 全语料 `sorry` | 词级 **5,749** / 代码区 **571**；`admit` 223 / **200** | 而 CI 报 0（口径不同）；**旧值 41,947 已撤回**（含依赖树），见 evidence-schema PR #55 |
 | 全语料 `admit` | 223 | 同上 |
-| 全语料 `axiom`/`opaque` | **0 / 0** | **旧值 263 已撤回**：那来自 vendored Mathlib ⇒ 本语料并未把结论塞进假公理，问题在占位（代码区 571 `sorry` / 200 `admit`）与从未构建；见 evidence-schema PR #55 |
+| 全语料 `axiom`/`opaque` | **260 / 0** | **二次更正**：上一轮我写 0 是因为行首锚定正则漏了 `re.M`（`^` 只匹配整串开头）。真值 260 条、分布在 83 个文件、200 个唯一名，含 `axiom CookLevin`、`axiom CircuitSAT_is_NPComplete`、`axiom yang_mills_mass_gap_axiom`、`axiom hodge_conjecture_axiom`、`axiom BSD_known_rank_0`、`axiom FirstFourZerosRH` ⇒ 旧的 263 数量级基本正确，指控恢复；名单见 evidence-schema `reports/toe-sylva-axioms-dfc8b03747.json` |
 | 全语料 `native_decide` | 43 | 信任 kernel 的判定 |
 
 **全语料声明密度**：行首 `theorem|lemma|example|def|…` 命中 **648,670** 次（TOE-SYLVA @ dfc8b037475d0487c2966b3afd03f0c473cb9f10 实测；**旧值 26,892,120 虚高约 41 倍**，因其统计了 vendored Mathlib）（下界，宽松式含 `protected` 会更高）。文件数与声明数都不能当作"已验证"的证据。
