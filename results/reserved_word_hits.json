@@ -1,0 +1,104 @@
+{
+ "C1": [
+  {
+   "file": "Meta/MathAgent.lean",
+   "reserved_words": [
+    "exists"
+   ]
+  }
+ ],
+ "C2": [
+  "EllipticCurveReduction.lean"
+ ],
+ "C3": [
+  "Complexity/CookLevin_theorem.lean",
+  "CondensedMatter/Superconductivity_Meta_Theorem.lean",
+  "CondensedMatter/Superconductivity_Symmetry_Classification.lean",
+  "MathematicalTools/CP004.lean",
+  "MathematicalTools/DynamicalSystem.lean",
+  "MathematicalTools/EmergentMath.lean",
+  "MathematicalTools/LocalGlobalTemplate.lean",
+  "MathematicalTools/Renormalization_Group_Formalization.lean",
+  "SAT.lean",
+  "SYLVA_FractionalStatistics.lean",
+  "SYLVA_SymmetryProtectedPhases.lean",
+  "Superconductivity/Superconductivity_Material_Derivation.lean",
+  "Superconductivity/Superconductivity_Pairing_Framework.lean"
+ ],
+ "detail": {
+  "Complexity/CookLevin_theorem.lean": {
+   "residual": 11,
+   "illegal_tokens": []
+  },
+  "CondensedMatter/Superconductivity_Meta_Theorem.lean": {
+   "residual": 41,
+   "illegal_tokens": [
+    "/--",
+    ":",
+    "\\",
+    "∈"
+   ]
+  },
+  "CondensedMatter/Superconductivity_Symmetry_Classification.lean": {
+   "residual": 3,
+   "illegal_tokens": [
+    "="
+   ]
+  },
+  "MathematicalTools/CP004.lean": {
+   "residual": 13,
+   "illegal_tokens": []
+  },
+  "MathematicalTools/DynamicalSystem.lean": {
+   "residual": 5,
+   "illegal_tokens": []
+  },
+  "MathematicalTools/EmergentMath.lean": {
+   "residual": 8,
+   "illegal_tokens": [
+    "!"
+   ]
+  },
+  "MathematicalTools/LocalGlobalTemplate.lean": {
+   "residual": 2,
+   "illegal_tokens": []
+  },
+  "MathematicalTools/Renormalization_Group_Formalization.lean": {
+   "residual": 1,
+   "illegal_tokens": []
+  },
+  "Meta/MathAgent.lean": {
+   "residual": 7,
+   "illegal_tokens": [
+    "exists"
+   ]
+  },
+  "SAT.lean": {
+   "residual": 9,
+   "illegal_tokens": [
+    "/--"
+   ]
+  },
+  "SYLVA_FractionalStatistics.lean": {
+   "residual": 1,
+   "illegal_tokens": []
+  },
+  "SYLVA_SymmetryProtectedPhases.lean": {
+   "residual": 2,
+   "illegal_tokens": []
+  },
+  "Superconductivity/Superconductivity_Material_Derivation.lean": {
+   "residual": 5,
+   "illegal_tokens": []
+  },
+  "Superconductivity/Superconductivity_Pairing_Framework.lean": {
+   "residual": 5,
+   "illegal_tokens": []
+  },
+  "EllipticCurveReduction.lean": {
+   "residual": 28,
+   "illegal_tokens": []
+  }
+ },
+ "method": "unexpected token 'X' where X is identifier-shaped and not a legal command keyword"
+}
