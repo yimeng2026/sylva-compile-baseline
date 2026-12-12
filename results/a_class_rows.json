@@ -1,0 +1,121 @@
+[
+  {
+    "file": "EllipticCurveReduction.lean",
+    "before": 4,
+    "sites": 30,
+    "after": 28,
+    "safe": true
+  },
+  {
+    "file": "Complexity/CookLevin_theorem.lean",
+    "before": 20,
+    "sites": 13,
+    "after": 11,
+    "safe": true
+  },
+  {
+    "file": "CondensedMatter/Superconductivity_Meta_Theorem.lean",
+    "before": 11,
+    "sites": 29,
+    "after": 41,
+    "safe": true
+  },
+  {
+    "file": "CondensedMatter/Superconductivity_Symmetry_Classification.lean",
+    "before": 32,
+    "sites": 31,
+    "after": 3,
+    "safe": true
+  },
+  {
+    "file": "MathematicalTools/CP004.lean",
+    "before": 14,
+    "sites": 3,
+    "after": 13,
+    "safe": true
+  },
+  {
+    "file": "MathematicalTools/DynamicalSystem.lean",
+    "before": 6,
+    "sites": 1,
+    "after": 5,
+    "safe": true
+  },
+  {
+    "file": "MathematicalTools/EmergentMath.lean",
+    "before": 45,
+    "sites": 14,
+    "after": 8,
+    "safe": true
+  },
+  {
+    "file": "MathematicalTools/LocalGlobalTemplate.lean",
+    "before": 15,
+    "sites": 7,
+    "after": 2,
+    "safe": true
+  },
+  {
+    "file": "MathematicalTools/ProvingTechniques.lean",
+    "before": 2,
+    "sites": 6,
+    "after": 3,
+    "safe": true
+  },
+  {
+    "file": "MathematicalTools/Renormalization_Group_Formalization.lean",
+    "before": 46,
+    "sites": 26,
+    "after": 1,
+    "safe": true
+  },
+  {
+    "file": "Meta/MathAgent.lean",
+    "before": 62,
+    "sites": 43,
+    "after": 7,
+    "safe": true
+  },
+  {
+    "file": "MillenniumProblems/BSD.lean",
+    "before": 11,
+    "sites": 12,
+    "after": 11,
+    "safe": true
+  },
+  {
+    "file": "NumberTheory/NumericalZeros.lean",
+    "before": 12,
+    "sites": 8,
+    "after": 5,
+    "safe": true
+  },
+  {
+    "file": "Superconductivity/Superconductivity_Material_Derivation.lean",
+    "before": 17,
+    "sites": 15,
+    "after": 5,
+    "safe": true
+  },
+  {
+    "file": "Superconductivity/Superconductivity_Pairing_Framework.lean",
+    "before": 19,
+    "sites": 18,
+    "after": 5,
+    "safe": true
+  },
+  {
+    "file": "Tests/sylva_auto_proofs.lean",
+    "before": 3,
+    "sites": 3,
+    "after": 0,
+    "safe": true
+  },
+  {
+    "file": "Tutorial/BasicTutorial.lean",
+    "before": 5,
+    "sites": 7,
+    "after": 0,
+    "safe": true
+  }
+]
