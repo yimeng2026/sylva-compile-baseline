@@ -1,0 +1,184 @@
+{
+  "rows": {
+    "Complexity/CookLevin_theorem.lean": {
+      "residual": 11,
+      "reserved_words": [],
+      "lean3_keywords": [],
+      "other_samples": [
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:140:6: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_do",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:213:34: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_d",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:278:70: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_d"
+      ]
+    },
+    "CondensedMatter/Superconductivity_Meta_Theorem.lean": {
+      "residual": 41,
+      "reserved_words": [
+        "axiom",
+        "with"
+      ],
+      "lean3_keywords": [],
+      "other_samples": [
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:261:25: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_d",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:275:48: error: unexpected token ':'; expected identifier",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:275:62: error: unexpected token ')'; expected command"
+      ]
+    },
+    "CondensedMatter/Superconductivity_Symmetry_Classification.lean": {
+      "residual": 3,
+      "reserved_words": [
+        "class"
+      ],
+      "lean3_keywords": [],
+      "other_samples": [
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:448:13: error: unexpected token ':='; expected 'abbrev' or identifier",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:449:10: error: unexpected token '='; expected 'abbrev' or identifier"
+      ]
+    },
+    "EllipticCurveReduction.lean": {
+      "residual": 28,
+      "reserved_words": [],
+      "lean3_keywords": [],
+      "other_samples": [
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:55:11: error: expected token",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:59:8: error: expected token",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:66:16: error: expected token"
+      ]
+    },
+    "MathematicalTools/CP004.lean": {
+      "residual": 13,
+      "reserved_words": [],
+      "lean3_keywords": [],
+      "other_samples": [
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:68:25: error: unexpected token '}'; expected '=>'",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:70:68: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_do",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:82:50: error: unexpected token '}'; expected '=>'"
+      ]
+    },
+    "MathematicalTools/DynamicalSystem.lean": {
+      "residual": 5,
+      "reserved_words": [],
+      "lean3_keywords": [],
+      "other_samples": [
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:105:73: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_d",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:168:47: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_d",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:175:56: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_d"
+      ]
+    },
+    "MathematicalTools/EmergentMath.lean": {
+      "residual": 8,
+      "reserved_words": [],
+      "lean3_keywords": [],
+      "other_samples": [
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:95:5: error: unexpected token '!'; expected '(', '_' or identifier",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:97:71: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_do",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:130:22: error: unexpected token '!'; expected '(', '_' or identifier"
+      ]
+    },
+    "MathematicalTools/LocalGlobalTemplate.lean": {
+      "residual": 2,
+      "reserved_words": [],
+      "lean3_keywords": [],
+      "other_samples": [
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:624:22: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_d",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:640:28: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_d"
+      ]
+    },
+    "MathematicalTools/Renormalization_Group_Formalization.lean": {
+      "residual": 1,
+      "reserved_words": [],
+      "lean3_keywords": [],
+      "other_samples": [
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:178:40: error: unexpected token '}'; expected '=>'"
+      ]
+    },
+    "Meta/MathAgent.lean": {
+      "residual": 7,
+      "reserved_words": [
+        "exists",
+        "have"
+      ],
+      "lean3_keywords": [],
+      "other_samples": [
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:262:65: error: unexpected token; expected '}'",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:346:14: error: unexpected token '|'; expected term"
+      ]
+    },
+    "SAT.lean": {
+      "residual": 9,
+      "reserved_words": [],
+      "lean3_keywords": [],
+      "other_samples": [
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:289:72: error: unexpected token '/--'; expected '#guard_msgs', 'abbrev', 'add_decl_",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:291:122: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:300:135: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_"
+      ]
+    },
+    "SYLVA_FractionalStatistics.lean": {
+      "residual": 1,
+      "reserved_words": [],
+      "lean3_keywords": [],
+      "other_samples": [
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:29:7: error: unexpected token; expected identifier"
+      ]
+    },
+    "SYLVA_SymmetryProtectedPhases.lean": {
+      "residual": 2,
+      "reserved_words": [],
+      "lean3_keywords": [],
+      "other_samples": [
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:74:7: error: unexpected token; expected identifier",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:77:7: error: unexpected token; expected identifier"
+      ]
+    },
+    "Superconductivity/Superconductivity_Material_Derivation.lean": {
+      "residual": 5,
+      "reserved_words": [],
+      "lean3_keywords": [],
+      "other_samples": [
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:208:23: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_d",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:253:19: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_d",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:261:19: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_d"
+      ]
+    },
+    "Superconductivity/Superconductivity_Pairing_Framework.lean": {
+      "residual": 5,
+      "reserved_words": [],
+      "lean3_keywords": [],
+      "other_samples": [
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:144:64: error: unexpected token '|'; expected term",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:149:62: error: unexpected token '|'; expected term",
+        "D:\\Synthesis\\leanbase\\synfix\\rc.lean:174:25: error: unexpected token '|'; expected term"
+      ]
+    }
+  },
+  "C1": [
+    "CondensedMatter/Superconductivity_Meta_Theorem.lean",
+    "CondensedMatter/Superconductivity_Symmetry_Classification.lean",
+    "Meta/MathAgent.lean"
+  ],
+  "C1b": [],
+  "C2": [
+    "EllipticCurveReduction.lean"
+  ],
+  "C3": [
+    "Complexity/CookLevin_theorem.lean",
+    "MathematicalTools/CP004.lean",
+    "MathematicalTools/DynamicalSystem.lean",
+    "MathematicalTools/EmergentMath.lean",
+    "MathematicalTools/LocalGlobalTemplate.lean",
+    "MathematicalTools/Renormalization_Group_Formalization.lean",
+    "SAT.lean",
+    "SYLVA_FractionalStatistics.lean",
+    "SYLVA_SymmetryProtectedPhases.lean",
+    "Superconductivity/Superconductivity_Material_Derivation.lean",
+    "Superconductivity/Superconductivity_Pairing_Framework.lean"
+  ],
+  "word_counts": {
+    "axiom": 1,
+    "with": 1,
+    "class": 1,
+    "exists": 1,
+    "have": 1
+  },
+  "note": "previous classification excluded tokens that are legal command keywords (class, axiom, ...); that conflation moved real C1 files into C3"
+}

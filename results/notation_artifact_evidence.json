@@ -1,0 +1,28 @@
+{
+  "minimal_repro_no_mathlib": {
+    "setbuilder": {
+      "input": "def S : Set Nat := { n | n > 3 }",
+      "result": "error: unexpected token '}'; expected '=>'"
+    },
+    "exists_unique": {
+      "input": "example : Prop := ∃! n : Nat, n = 0",
+      "result": "error: unexpected token '!'; expected '(', '_' or identifier"
+    },
+    "control_plain": {
+      "input": "example : Prop := forall n : Nat, n = n",
+      "result": "clean"
+    }
+  },
+  "corpus_counts": {
+    "set_builder_files": 27,
+    "exists_unique_files": 4,
+    "postulate_files": 4,
+    "total_lean_files": 22178
+  },
+  "postulate_status": {
+    "defined_anywhere_in_corpus": false,
+    "lean4_reference_manual": "only `axiom` declarations exist; no `postulate` command",
+    "conclusion": "genuine Lean-3 leftover defect class (4 files), independent of the instrument's notation problem"
+  },
+  "consequence": "residual classification is provisional until PR #39 (sound instrument) runs; do not refine defect taxonomy with a ruler known to fabricate errors"
+}
