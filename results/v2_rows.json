@@ -1,0 +1,214 @@
+[
+  {
+    "file": "CookLevin/Encoding.lean",
+    "pairs": 3,
+    "touched": 3,
+    "before": 0,
+    "after": 0,
+    "safe": false,
+    "sample_after": []
+  },
+  {
+    "file": "CookLevin/Reduction.lean",
+    "pairs": 4,
+    "touched": 4,
+    "before": 0,
+    "after": 0,
+    "safe": false,
+    "sample_after": []
+  },
+  {
+    "file": "CookLevin/SAT.lean",
+    "pairs": 5,
+    "touched": 5,
+    "before": 0,
+    "after": 0,
+    "safe": false,
+    "sample_after": []
+  },
+  {
+    "file": "CourseChain/Qp.lean",
+    "pairs": 4,
+    "touched": 4,
+    "before": 4,
+    "after": 4,
+    "safe": false,
+    "sample_after": [
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:47:47: error: expected token",
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:55:44: error: expected token"
+    ]
+  },
+  {
+    "file": "CourseChain/Zp.lean",
+    "pairs": 5,
+    "touched": 5,
+    "before": 5,
+    "after": 5,
+    "safe": false,
+    "sample_after": [
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:51:47: error: expected token",
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:61:44: error: expected token"
+    ]
+  },
+  {
+    "file": "LowDepthLowerBound.lean",
+    "pairs": 1,
+    "touched": 1,
+    "before": 39,
+    "after": 39,
+    "safe": true,
+    "sample_after": [
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:87:19: error: unexpected token '|'; expected ')'",
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:91:10: error: unexpected identifier; expected 'instance'"
+    ]
+  },
+  {
+    "file": "MathematicalTools/EmergentMath.lean",
+    "pairs": 1,
+    "touched": 1,
+    "before": 45,
+    "after": 44,
+    "safe": true,
+    "sample_after": [
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:95:5: error: unexpected token '!'; expected '(', '_' or identifier",
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:97:71: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_doc', 'axiom', 'binder_predicate', 'builtin_dsimproc', 'builtin_dsimproc_decl', 'builtin_grind_propagator', 'builtin_initialize', 'builtin_simproc', 'builtin_simproc_decl', 'class', 'coinductive', 'declare_command_config_elab', 'declare_config_elab', 'declare_config_getter', 'declare_simp_like_tactic', 'declare_syntax_cat', 'def', 'dsimproc', 'dsimproc_decl', 'elab', 'elab_rules', 'example', 'grind_propagator', 'inductive', 'infix', 'infixl', 'infixr', 'initialize', 'instance', 'macro', 'macro_rules', 'notation', 'opaque', 'postfix', 'prefix', 'recommended_spelling', 'register_builtin_option', 'register_error_explanation', 'register_grind_attr', 'register_label_attr', 'register_linter_set', 'register_option', 'register_simp_attr', 'register_tactic_tag', 'register_try?_tactic', 'simproc', 'simproc_decl', 'structure', 'syntax', 'tactic_extension', 'theorem' or 'unif_hint'"
+    ]
+  },
+  {
+    "file": "MathematicalTools/LocalGlobalTemplate.lean",
+    "pairs": 2,
+    "touched": 2,
+    "before": 15,
+    "after": 15,
+    "safe": true,
+    "sample_after": [
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:536:35: error: unexpected token '\\'; expected '#guard_msgs', 'abbrev', 'add_decl_doc', 'axiom', 'binder_predicate', 'builtin_dsimproc', 'builtin_dsimproc_decl', 'builtin_grind_propagator', 'builtin_initialize', 'builtin_simproc', 'builtin_simproc_decl', 'class', 'coinductive', 'declare_command_config_elab', 'declare_config_elab', 'declare_config_getter', 'declare_simp_like_tactic', 'declare_syntax_cat', 'def', 'dsimproc', 'dsimproc_decl', 'elab', 'elab_rules', 'example', 'grind_propagator', 'inductive', 'infix', 'infixl', 'infixr', 'initialize', 'instance', 'macro', 'macro_rules', 'notation', 'opaque', 'postfix', 'prefix', 'recommended_spelling', 'register_builtin_option', 'register_error_explanation', 'register_grind_attr', 'register_label_attr', 'register_linter_set', 'register_option', 'register_simp_attr', 'register_tactic_tag', 'register_try?_tactic', 'simproc', 'simproc_decl', 'structure', 'syntax', 'tactic_extension', 'theorem' or 'unif_hint'",
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:550:25: error: unexpected token '\\'; expected command"
+    ]
+  },
+  {
+    "file": "MathematicalTools/Renormalization_Group_Formalization.lean",
+    "pairs": 5,
+    "touched": 5,
+    "before": 46,
+    "after": 43,
+    "safe": true,
+    "sample_after": [
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:178:40: error: unexpected token '}'; expected '=>'",
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:258:16: error: unexpected token '/--'; expected ':=' or '|'"
+    ]
+  },
+  {
+    "file": "Meta/MathAgent.lean",
+    "pairs": 4,
+    "touched": 4,
+    "before": 62,
+    "after": 59,
+    "safe": true,
+    "sample_after": [
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:145:34: error: unexpected token 'exists'; expected '#guard_msgs', 'abbrev', 'add_decl_doc', 'axiom', 'binder_predicate', 'builtin_dsimproc', 'builtin_dsimproc_decl', 'builtin_grind_propagator', 'builtin_initialize', 'builtin_simproc', 'builtin_simproc_decl', 'class', 'coinductive', 'declare_command_config_elab', 'declare_config_elab', 'declare_config_getter', 'declare_simp_like_tactic', 'declare_syntax_cat', 'def', 'dsimproc', 'dsimproc_decl', 'elab', 'elab_rules', 'example', 'grind_propagator', 'inductive', 'infix', 'infixl', 'infixr', 'initialize', 'instance', 'macro', 'macro_rules', 'notation', 'opaque', 'postfix', 'prefix', 'recommended_spelling', 'register_builtin_option', 'register_error_explanation', 'register_grind_attr', 'register_label_attr', 'register_linter_set', 'register_option', 'register_simp_attr', 'register_tactic_tag', 'register_try?_tactic', 'simproc', 'simproc_decl', 'structure', 'syntax', 'tactic_extension', 'theorem' or 'unif_hint'",
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:156:2: error: unexpected token 'exists'; expected command"
+    ]
+  },
+  {
+    "file": "NPClass/Basic.lean",
+    "pairs": 3,
+    "touched": 3,
+    "before": 2,
+    "after": 2,
+    "safe": false,
+    "sample_after": [
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:66:17: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_doc', 'axiom', 'binder_predicate', 'builtin_dsimproc', 'builtin_dsimproc_decl', 'builtin_grind_propagator', 'builtin_initialize', 'builtin_simproc', 'builtin_simproc_decl', 'class', 'coinductive', 'declare_command_config_elab', 'declare_config_elab', 'declare_config_getter', 'declare_simp_like_tactic', 'declare_syntax_cat', 'def', 'dsimproc', 'dsimproc_decl', 'elab', 'elab_rules', 'example', 'grind_propagator', 'inductive', 'infix', 'infixl', 'infixr', 'initialize', 'instance', 'macro', 'macro_rules', 'notation', 'opaque', 'postfix', 'prefix', 'recommended_spelling', 'register_builtin_option', 'register_error_explanation', 'register_grind_attr', 'register_label_attr', 'register_linter_set', 'register_option', 'register_simp_attr', 'register_tactic_tag', 'register_try?_tactic', 'simproc', 'simproc_decl', 'structure', 'syntax', 'tactic_extension', 'theorem' or 'unif_hint'",
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:78:32: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_doc', 'axiom', 'binder_predicate', 'builtin_dsimproc', 'builtin_dsimproc_decl', 'builtin_grind_propagator', 'builtin_initialize', 'builtin_simproc', 'builtin_simproc_decl', 'class', 'coinductive', 'declare_command_config_elab', 'declare_config_elab', 'declare_config_getter', 'declare_simp_like_tactic', 'declare_syntax_cat', 'def', 'dsimproc', 'dsimproc_decl', 'elab', 'elab_rules', 'example', 'grind_propagator', 'inductive', 'infix', 'infixl', 'infixr', 'initialize', 'instance', 'macro', 'macro_rules', 'notation', 'opaque', 'postfix', 'prefix', 'recommended_spelling', 'register_builtin_option', 'register_error_explanation', 'register_grind_attr', 'register_label_attr', 'register_linter_set', 'register_option', 'register_simp_attr', 'register_tactic_tag', 'register_try?_tactic', 'simproc', 'simproc_decl', 'structure', 'syntax', 'tactic_extension', 'theorem' or 'unif_hint'"
+    ]
+  },
+  {
+    "file": "NPClass/PolynomialTime.lean",
+    "pairs": 1,
+    "touched": 1,
+    "before": 0,
+    "after": 0,
+    "safe": false,
+    "sample_after": []
+  },
+  {
+    "file": "NumberTheory/NumericalZeros.lean",
+    "pairs": 1,
+    "touched": 1,
+    "before": 12,
+    "after": 12,
+    "safe": true,
+    "sample_after": [
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:95:2: error: expected token",
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:101:2: error: expected token"
+    ]
+  },
+  {
+    "file": "SAT.lean",
+    "pairs": 1,
+    "touched": 1,
+    "before": 9,
+    "after": 9,
+    "safe": true,
+    "sample_after": [
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:289:72: error: unexpected token '/--'; expected '#guard_msgs', 'abbrev', 'add_decl_doc', 'axiom', 'binder_predicate', 'builtin_dsimproc', 'builtin_dsimproc_decl', 'builtin_grind_propagator', 'builtin_initialize', 'builtin_simproc', 'builtin_simproc_decl', 'class', 'coinductive', 'declare_command_config_elab', 'declare_config_elab', 'declare_config_getter', 'declare_simp_like_tactic', 'declare_syntax_cat', 'def', 'dsimproc', 'dsimproc_decl', 'elab', 'elab_rules', 'example', 'grind_propagator', 'inductive', 'infix', 'infixl', 'infixr', 'initialize', 'instance', 'macro', 'macro_rules', 'notation', 'opaque', 'postfix', 'prefix', 'recommended_spelling', 'register_builtin_option', 'register_error_explanation', 'register_grind_attr', 'register_label_attr', 'register_linter_set', 'register_option', 'register_simp_attr', 'register_tactic_tag', 'register_try?_tactic', 'simproc', 'simproc_decl', 'structure', 'syntax', 'tactic_extension', 'theorem' or 'unif_hint'",
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:291:122: error: unexpected identifier; expected '#guard_msgs', 'abbrev', 'add_decl_doc', 'axiom', 'binder_predicate', 'builtin_dsimproc', 'builtin_dsimproc_decl', 'builtin_grind_propagator', 'builtin_initialize', 'builtin_simproc', 'builtin_simproc_decl', 'class', 'coinductive', 'declare_command_config_elab', 'declare_config_elab', 'declare_config_getter', 'declare_simp_like_tactic', 'declare_syntax_cat', 'def', 'dsimproc', 'dsimproc_decl', 'elab', 'elab_rules', 'example', 'grind_propagator', 'inductive', 'infix', 'infixl', 'infixr', 'initialize', 'instance', 'macro', 'macro_rules', 'notation', 'opaque', 'postfix', 'prefix', 'recommended_spelling', 'register_builtin_option', 'register_error_explanation', 'register_grind_attr', 'register_label_attr', 'register_linter_set', 'register_option', 'register_simp_attr', 'register_tactic_tag', 'register_try?_tactic', 'simproc', 'simproc_decl', 'structure', 'syntax', 'tactic_extension', 'theorem' or 'unif_hint'"
+    ]
+  },
+  {
+    "file": "SYLVA_Ethics.lean",
+    "pairs": 1,
+    "touched": 1,
+    "before": 1,
+    "after": 0,
+    "safe": true,
+    "sample_after": []
+  },
+  {
+    "file": "SYLVA_FractionalStatistics.lean",
+    "pairs": 6,
+    "touched": 6,
+    "before": 7,
+    "after": 1,
+    "safe": true,
+    "sample_after": [
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:29:7: error: unexpected token; expected identifier"
+    ]
+  },
+  {
+    "file": "SYLVA_QuantumInformationUnity.lean",
+    "pairs": 2,
+    "touched": 2,
+    "before": 6,
+    "after": 2,
+    "safe": true,
+    "sample_after": [
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:62:66: error: expected token",
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:68:3: error: expected token"
+    ]
+  },
+  {
+    "file": "SYLVA_SymmetryProtectedPhases.lean",
+    "pairs": 6,
+    "touched": 6,
+    "before": 8,
+    "after": 2,
+    "safe": true,
+    "sample_after": [
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:74:7: error: unexpected token; expected identifier",
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:77:7: error: unexpected token; expected identifier"
+    ]
+  },
+  {
+    "file": "SymmetricFunctions.lean",
+    "pairs": 3,
+    "touched": 3,
+    "before": 57,
+    "after": 54,
+    "safe": true,
+    "sample_after": [
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:40:29: error: unexpected token '//'; expected '_' or identifier",
+      "D:\\Synthesis\\leanbase\\synfix\\n_a.lean:45:22: error: unexpected token ':'; expected '_' or identifier"
+    ]
+  }
+]
