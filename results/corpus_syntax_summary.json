@@ -1,0 +1,193 @@
+{
+  "toolchain": "leanprover/lean4:v4.29.0",
+  "method": "strip import lines + inject Mathlib notation macro (Type*) ; count syntax-phase messages",
+  "corpus_lean_files": 22177,
+  "skipped_over_2MB": 1,
+  "class_A_literal_slash_n_after_doc Terminator": {
+    "candidates": 18,
+    "confirmed": 17
+  },
+  "class_B_stacked_doc_comments": {
+    "candidates": 316,
+    "confirmed": 316,
+    "precision": 1.0
+  },
+  "candidates_total": 334,
+  "candidates_confirmed_broken": 333,
+  "filter_precision": 0.997,
+  "non_candidate_sample": {
+    "n": 120,
+    "broken": 2,
+    "rate": 0.0167,
+    "ci95": [
+      0.002,
+      0.059
+    ],
+    "third_class_examples": [
+      "TOE_SYLVA_Solutions/BerryPhase_GaugeInvariance.lean",
+      "TOE_SYLVA_Project/TOESylva/Solutions/NavierStokes.lean"
+    ]
+  },
+  "corpus_estimate": {
+    "confirmed": 333,
+    "additional_expected": 364,
+    "total_point": 697,
+    "total_ci95": [
+      377,
+      1622
+    ],
+    "non_candidate_population": 21843
+  },
+  "top_broken": [
+    {
+      "file": "Meta/MathAgent.lean",
+      "diags": 62,
+      "A": true,
+      "B": false
+    },
+    {
+      "file": "MathematicalTools/Renormalization_Group_Formalization.lean",
+      "diags": 46,
+      "A": true,
+      "B": false
+    },
+    {
+      "file": "MathematicalTools/EmergentMath.lean",
+      "diags": 45,
+      "A": true,
+      "B": false
+    },
+    {
+      "file": "CondensedMatter/Superconductivity_Symmetry_Classification.lean",
+      "diags": 32,
+      "A": true,
+      "B": false
+    },
+    {
+      "file": "Complexity/CookLevin_theorem.lean",
+      "diags": 20,
+      "A": true,
+      "B": false
+    },
+    {
+      "file": "Superconductivity/Superconductivity_Pairing_Framework.lean",
+      "diags": 19,
+      "A": true,
+      "B": false
+    },
+    {
+      "file": "Superconductivity/Superconductivity_Material_Derivation.lean",
+      "diags": 17,
+      "A": true,
+      "B": false
+    },
+    {
+      "file": "MathematicalTools/LocalGlobalTemplate.lean",
+      "diags": 15,
+      "A": true,
+      "B": false
+    },
+    {
+      "file": "MathematicalTools/CP004.lean",
+      "diags": 14,
+      "A": true,
+      "B": false
+    },
+    {
+      "file": "NumberTheory/NumericalZeros.lean",
+      "diags": 12,
+      "A": true,
+      "B": false
+    },
+    {
+      "file": "CondensedMatter/Superconductivity_Meta_Theorem.lean",
+      "diags": 11,
+      "A": true,
+      "B": false
+    },
+    {
+      "file": "MillenniumProblems/BSD.lean",
+      "diags": 11,
+      "A": true,
+      "B": false
+    },
+    {
+      "file": "SAT.lean",
+      "diags": 9,
+      "A": false,
+      "B": true
+    },
+    {
+      "file": "SYLVA_AbelianCategories.lean",
+      "diags": 8,
+      "A": false,
+      "B": true
+    },
+    {
+      "file": "SYLVA_AdS3QuantumGravity.lean",
+      "diags": 8,
+      "A": false,
+      "B": true
+    },
+    {
+      "file": "SYLVA_Aesthetics.lean",
+      "diags": 8,
+      "A": false,
+      "B": true
+    },
+    {
+      "file": "SYLVA_AlgebraicGeometry10.lean",
+      "diags": 8,
+      "A": false,
+      "B": true
+    },
+    {
+      "file": "SYLVA_AlgebraicTopology11.lean",
+      "diags": 8,
+      "A": false,
+      "B": true
+    },
+    {
+      "file": "SYLVA_AlgorithmicInformation.lean",
+      "diags": 8,
+      "A": false,
+      "B": true
+    },
+    {
+      "file": "SYLVA_AsymptoticSafety.lean",
+      "diags": 8,
+      "A": false,
+      "B": true
+    },
+    {
+      "file": "SYLVA_BifurcationTheory.lean",
+      "diags": 8,
+      "A": false,
+      "B": true
+    },
+    {
+      "file": "SYLVA_BlockchainMath.lean",
+      "diags": 8,
+      "A": false,
+      "B": true
+    },
+    {
+      "file": "SYLVA_BraidGroups4.lean",
+      "diags": 8,
+      "A": false,
+      "B": true
+    },
+    {
+      "file": "SYLVA_BraidGroups5.lean",
+      "diags": 8,
+      "A": false,
+      "B": true
+    },
+    {
+      "file": "SYLVA_CategoryTheoryLogic.lean",
+      "diags": 8,
+      "A": false,
+      "B": true
+    }
+  ]
+}
