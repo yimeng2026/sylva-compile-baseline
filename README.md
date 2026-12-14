@@ -1,5 +1,10 @@
 # sylva-compile-baseline
 
+
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-12 · 60 次提交 · **地基线 · TOE-SYLVA**
+> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+
 **目的**：给 TOE-SYLVA 的 Lean 语料建一份**可复算的编译基线**，回答一个此前从未被诚实回答过的问题——
 
 > 这些 `.lean` 文件，到底有多少**真的被 Lean 接受过**？
