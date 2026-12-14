@@ -77,7 +77,7 @@
 ## 6. 修复路线（按性价比）
 
 1. **一行修**：把 30 个文件里的字面 `-\n` 还原成换行（+21 处 glued import）→ 使这些文件至少能解析。
-2. **CI 真编译**（本仓 `.github/workflows/lean-compile-check.yml` 已给出可直接搬到 TOE-SYLVA 的版本）：用 `leanprover-community/setup-mathlib` 建依赖，对**有界 roots 子集**跑 `lake build`，把"grep sorry"换成"Lean 接受/拒绝"。**这一步才把 self-reported 变成 machine_checked。**
+2. **CI 真编译**（本仓 `templates/lean-compile-check.yml` 已给出可直接搬到 TOE-SYLVA 的版本）：用 `leanprover-community/setup-mathlib` 建依赖，对**有界 roots 子集**跑 `lake build`，把"grep sorry"换成"Lean 接受/拒绝"。**这一步才把 self-reported 变成 machine_checked。**
 3. **空文件治理**：3,158 个空 `.lean` 应从"成果计数"里剔除或明确标注——它们贡献文件数，不贡献任何定理。
 4. 只有 2 落地后，"我们有多少定理被机器接受"才有资格出现在任何对外文档里。
 
@@ -85,10 +85,10 @@
 
 ```bash
 # 全部只读；本机需 elan + leanprover/lean4:v4.29.0（仓库 pin 的版本）
-python scan_roots.py        # 项目结构 / 依赖 / 标记计数
-python compile_baseline.py  # 分层：空/占位/仅定义/含定理 -> 真编译判定
-python defect_precise.py    # 精确缺陷计数 + 依赖墙直接证据
-python syntax_sample.py     # Mathlib 依赖文件的分层抽样判定
+python scripts/scan_roots.py        # 项目结构 / 依赖 / 标记计数
+python scripts/compile_baseline.py  # 分层：空/占位/仅定义/含定理 -> 真编译判定
+python scripts/defect_precise.py    # 精确缺陷计数 + 依赖墙直接证据
+python scripts/syntax_sample.py     # Mathlib 依赖文件的分层抽样判定
 ```
 原始输出见 `results/`（JSON，逐文件可追）。目录路径写死为本地克隆位置，换机需改 `ROOT`。
 
