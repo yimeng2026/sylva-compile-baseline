@@ -1,0 +1,8 @@
+version: 2
+updates:
+  # 本仓库当前只依赖 GitHub Actions。
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
